@@ -4,29 +4,33 @@
    ========================================================================== */
 
 :root {
-  --bg-base: #faf9f6;
-  --bg-surface: #ffffff;
-  --bg-subtle: #f3f1ec;
-  --bg-code: #161b22;
+  --bg-base: #0e1116;
+  --bg-surface: #151a22;
+  --bg-subtle: #1c222d;
+  --bg-code: #0a0d12;
 
-  --border-subtle: #e4e1d8;
-  --border-strong: #cbd5e1;
+  --border-subtle: #252c38;
+  --border-strong: #374151;
 
-  --text-primary: #111827;
-  --text-secondary: #475569;
-  --text-muted: #64748b;
+  --text-primary: #f3f4f6;
+  --text-secondary: #a1a9b8;
+  --text-muted: #788296;
 
-  --accent: #1e3a8a;
-  --accent-soft: #eff6ff;
+  --accent: #60a5fa;
+  --accent-soft: rgba(96, 165, 250, 0.10);
+  --accent-border: rgba(96, 165, 250, 0.28);
 
-  --green: #047857;
-  --green-soft: #ecfdf5;
-  --red: #b91c1c;
-  --red-soft: #fef2f2;
-  --amber: #b45309;
-  --amber-soft: #fffbeb;
-  --indigo: #3730a3;
-  --indigo-soft: #eef2ff;
+  --green: #34d399;
+  --green-soft: rgba(52, 211, 153, 0.08);
+  --green-border: rgba(52, 211, 153, 0.28);
+  --red: #f87171;
+  --red-soft: rgba(248, 113, 113, 0.08);
+  --red-border: rgba(248, 113, 113, 0.28);
+  --amber: #fbbf24;
+  --amber-soft: rgba(251, 191, 36, 0.08);
+  --amber-border: rgba(251, 191, 36, 0.28);
+  --indigo: #818cf8;
+  --indigo-soft: rgba(129, 140, 248, 0.09);
 
   --font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -36,7 +40,7 @@
   --radius-md: 6px;
 }
 
-/* Global canvas — warm editorial paper, zero gradients/dots */
+/* Global canvas — matte charcoal dark editorial, zero neon/dots */
 html, body {
   background-color: var(--bg-base);
   color: var(--text-primary);
@@ -415,7 +419,7 @@ html, body {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 16px 18px;
-  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.04);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -448,22 +452,22 @@ html, body {
 
 .card-soft-cyan {
   background: var(--accent-soft);
-  border-color: #bfdbfe;
+  border-color: var(--accent-border);
 }
 
 .card-soft-green {
   background: var(--green-soft);
-  border-color: #a7f3d0;
+  border-color: var(--green-border);
 }
 
 .card-soft-red {
   background: var(--red-soft);
-  border-color: #fecaca;
+  border-color: var(--red-border);
 }
 
 .card-soft-amber {
   background: var(--amber-soft);
-  border-color: #fde68a;
+  border-color: var(--amber-border);
 }
 
 /* Callout banner */
@@ -516,7 +520,7 @@ html, body {
 /* Code Window — Minimal technical header, zero macOS dots */
 .code-window {
   background: var(--bg-code);
-  border: 1px solid #2b323b;
+  border: 1px solid #242b38;
   border-radius: var(--radius-md);
   overflow: hidden;
   display: flex;
@@ -529,8 +533,8 @@ html, body {
   align-items: center;
   justify-content: space-between;
   padding: 7px 14px;
-  background: #1f2630;
-  border-bottom: 1px solid #2b323b;
+  background: #151a22;
+  border-bottom: 1px solid #242b38;
 }
 
 .code-filename {
@@ -645,7 +649,7 @@ html, body {
   font-weight: 700;
   color: var(--accent);
   background: var(--accent-soft);
-  border: 1px solid #bfdbfe;
+  border: 1px solid var(--accent-border);
   border-radius: var(--radius-sm);
   padding: 5px 10px;
   min-width: 72px;
@@ -746,13 +750,13 @@ html, body {
 }
 
 .timer-btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #f8fafc;
 }
 
 .timer-btn-primary:hover {
-  background: #172554;
+  background: #1d4ed8;
 }
 
 /* Checklist grid */
@@ -772,7 +776,7 @@ html, body {
   height: 26px;
   border-radius: var(--radius-sm);
   background: var(--accent-soft);
-  border: 1px solid #bfdbfe;
+  border: 1px solid var(--accent-border);
   color: var(--accent);
   font-family: var(--font-mono);
   font-size: 0.74em;
