@@ -111,8 +111,11 @@ Para potenciar la creación y revisión de la presentación, se recomienda conec
 
 ## 7. Reglas para los Agentes
 
+- **Contexto obligatorio antes de editar:** Lee `docs/constitution.md` y la especificación activa en `specs/` antes de tocar código, componentes Vue o slides.
+- **Sin dependencias ni cambios de formato implícitos:** No añadas dependencias en `package.json` ni cambies el formato o stack de la presentación (Slidev, Mermaid, UnoCSS) sin haber actualizado antes la spec correspondiente.
+- **Protección de especificaciones:** No modifiques archivos dentro de `specs/` ni `docs/constitution.md` salvo petición explícita del usuario.
 - **Idioma:** Todo el contenido de la presentación, notas del orador y documentación del proyecto se redacta en **español** (salvo términos técnicos estándar como *Spec-Driven Development*, *Prompt*, *Workflow*, *CLI*, etc.).
 - **Claridad visual ante todo:** Ninguna slide debe sobrecargarse. Si un tema requiere más de 6 líneas o más de 15 líneas de código, divídelo en dos slides o usa `v-click` / pasos progresivos.
 - **Notas del orador:** Toda slide de contenido debe incluir notas del orador en comentario HTML (`<!-- ... -->`) explicando qué decir y qué enfatizar.
 - **Ejemplos verificables:** Los fragmentos de código, archivos `AGENTS.md` de ejemplo y comandos mostrados en el curso deben ser realistas y consistentes entre sí.
-- **No improvisar sin spec:** Antes de generar un módulo nuevo de slides, revisar o actualizar primero su especificación/índice en `specs/`.
+- **No improvisar sin spec:** Antes de generar un módulo nuevo de slides, revisa primero su especificación/índice en `specs/`.
