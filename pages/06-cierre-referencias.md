@@ -35,11 +35,15 @@ Qué enfatizar: Incluso una spec corta de diez líneas ya cambia por completo la
 layout: statement
 ---
 
-# Preguntas, contacto y repositorio oficial
+# ¡Gracias por acompañarme en este taller!
 
-<div class="grid grid-cols-12 gap-6 items-center mt-3">
-  <div class="col-span-7">
-    <ProfileCard />
+<div class="grid grid-cols-12 gap-8 items-center mt-4">
+  <div class="col-span-7 space-y-5">
+    <p class="text-base leading-relaxed" style="color: var(--text);">
+      Espero que este método te ayude a construir software más claro y robusto con IA.
+      Abrimos espacio para tus preguntas y sigamos en contacto:
+    </p>
+    <ProfileCard compact />
   </div>
   <div class="col-span-5 flex justify-center">
     <QrRepo label="Descarga el repositorio oficial" />
@@ -48,8 +52,8 @@ layout: statement
 
 <!--
 Tiempo: 5 min
-Qué decir: Abrimos espacio para preguntas finales sobre SDD, la carrera o la práctica. Ahí tienen el código QR permanente y mis redes sociales para seguir en contacto.
-Qué enfatizar: Agradecer la atención y recordar que todas las fuentes están en la siguiente diapositiva.
+Qué decir: Muchas gracias por su tiempo y participación. Abrimos espacio para preguntas finales sobre SDD, la carrera o la práctica. Ahí tienen mis redes sociales y el código QR permanente del repositorio.
+Qué enfatizar: Agradecer la atención e invitarlos a escribirme si prueban SDD en sus proyectos.
 -->
 
 ---
