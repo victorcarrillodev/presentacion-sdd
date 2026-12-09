@@ -1,6 +1,6 @@
 # Especificación 001 — Presentación del Taller de SDD (MVP)
 
-> **Estado:** Lista para planificación  
+> **Estado:** Reemplazada por [002-rediseno-profesional](../002-rediseno-profesional/spec.md) (histórico)  
 > **Documento de gobierno:** [constitution.md](../../docs/constitution.md)
 
 ---

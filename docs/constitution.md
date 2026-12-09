@@ -24,7 +24,7 @@ Esta Constitución establece los principios rectores, restricciones técnicas, e
 - **Una idea principal por diapositiva.**
 - Máximo **5 a 7 puntos cortos** (*bullets*) o **6 líneas de texto** por slide; evitar muros de texto.
 - Bloques de código limitados a **~15 líneas visibles**. Si un ejemplo requiere más, se divide en varias slides o se revela progresivamente con `v-click`.
-- Priorizar **diagramas (Mermaid.js)**, tablas comparativas y esquemas visuales frente a párrafos explicativos.
+- Priorizar **diagramas a medida (SVG/Vue)**, ilustraciones, tablas comparativas y esquemas visuales frente a párrafos explicativos. Mermaid.js queda como opción secundaria para esquemas simples o borradores.
 
 ### 2.3 Pedagogía Orientada a la Práctica
 Cada módulo del curso debe seguir una progresión clara:
@@ -49,10 +49,10 @@ Cada módulo del curso debe seguir una progresión clara:
 ## Artículo 3. Stack Tecnológico y Arquitectura
 
 1. **Motor de presentación:** **Slidev** (Markdown + Vue 3 + Vite).
-2. **Diagramas:** **Mermaid.js** integrado en Slidev.
-3. **Estilos:** **UnoCSS** / utilidades compatibles con Tailwind integradas en Slidev.
+2. **Diagramas e ilustraciones:** diagramas a medida en **SVG/componentes Vue** e ilustraciones en `public/`. **Mermaid.js** (integrado en Slidev) se permite como opción secundaria.
+3. **Estilos y tema:** **UnoCSS** / utilidades compatibles con Tailwind, más un **tema visual propio** (paleta, tipografías locales y estilos globales definidos en un solo lugar). Las fuentes e imágenes deben estar disponibles sin conexión.
 4. **QA Visual y Exportación:** **Playwright** (`playwright-chromium`) para exportar a PDF/PNG y validar renderizado.
-5. **Gestor de paquetes:** `pnpm` (con Node.js v24).
+5. **Gestor de paquetes:** `bun` (con Node.js v24 disponible para Slidev).
 6. **Estructura modular obligatoria:**
    - `docs/`: Documentación de gobierno del proyecto (incluyendo esta Constitución).
    - `specs/`: Especificaciones funcionales, pedagógicas y guiones por módulo.
@@ -87,8 +87,8 @@ El ciclo de vida para añadir o modificar cualquier módulo sigue estrictamente 
 
 Ningún cambio o módulo se considera completo hasta superar estas validaciones:
 
-1. **Build limpio:** `pnpm build` debe finalizar sin errores de sintaxis Markdown, Vue o Vite.
-2. **Cero desbordamiento (*No Overflow*):** Ninguna diapositiva puede presentar texto cortado, scroll vertical no intencionado o solapamiento de elementos al renderizarse (verificable mediante `pnpm export` / exportación PNG con Playwright o inspección en navegador).
+1. **Build limpio:** `bun run build` debe finalizar sin errores de sintaxis Markdown, Vue o Vite.
+2. **Cero desbordamiento (*No Overflow*):** Ninguna diapositiva puede presentar texto cortado, scroll vertical no intencionado o solapamiento de elementos al renderizarse (verificable mediante `bun run export` / exportación PNG con Playwright o inspección en navegador).
 3. **Legibilidad y contraste:** Los bloques de código, diagramas Mermaid y textos deben mantener contraste y tamaño de fuente legibles en proyección.
 4. **Cumplimiento de notas:** Toda slide de contenido cuenta con su bloque `<!-- ... -->` de notas del orador.
 5. **Coherencia con `specs/`:** El contenido implementado coincide con los objetivos y la estructura definidos en su especificación correspondiente.
@@ -100,3 +100,10 @@ Ningún cambio o módulo se considera completo hasta superar estas validaciones:
 1. **Precedencia:** En caso de conflicto entre una diapositiva, un componente o una instrucción puntual y esta Constitución, prevalece esta Constitución (salvo actualización explícita y consensuada de la misma).
 2. **Enmiendas:** Cualquier cambio a estos principios debe quedar reflejado en `docs/constitution.md` con un motivo claro, manteniendo la coherencia con `AGENTS.md`.
 3. **Contexto para Agentes:** `AGENTS.md` actúa como guía operativa diaria para los agentes de IA y debe permanecer alineado con los principios definidos en este documento.
+
+### Registro de enmiendas
+
+| Fecha | Cambio | Motivo |
+| :--- | :--- | :--- |
+| 2026-12-09 | Arts. 2.2 y 3: diagramas a medida (SVG/Vue) y tema visual propio; Mermaid pasa a opción secundaria. | Spec 002 (rediseño profesional): la versión inicial se percibía poco madura. |
+| 2026-12-09 | Arts. 3 y 6: `pnpm` sustituido por `bun`. | El proyecto migró a `bun`; la constitución estaba desactualizada. |
