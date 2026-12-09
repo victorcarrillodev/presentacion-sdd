@@ -1,0 +1,26 @@
+:root {
+  /* Paleta corporativa (Spec 002 · RF-01) */
+  --bg: #111418;
+  --surface: #1A1F26;
+  --surface-elevated: #222831;
+  --border: #2E3744;
+
+  --text: #E8EDF2;
+  --muted: #9AA6B2;
+
+  --accent: #10B981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-border: rgba(16, 185, 129, 0.45);
+
+  --accent-2: #F472B6;
+  --accent-2-soft: rgba(244, 114, 182, 0.14);
+  --accent-2-border: rgba(244, 114, 182, 0.45);
+
+  --white: #FFFFFF;
+  --black: #000000;
+
+  /* Tipografías locales (@fontsource) */
+  --font-title: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

@@ -14,19 +14,19 @@ const props = withDefaults(
 
 const styleMap = {
   concept: {
-    wrapper: 'border-cyan-500/50 bg-cyan-950/35',
-    badge: 'text-cyan-300',
-    defaultTitle: 'Concepto clave',
+    boxStyle: 'border-color: var(--accent-border); background-color: var(--accent-soft);',
+    badgeStyle: 'color: var(--accent);',
+    defaultTitle: 'Principio',
   },
   antipattern: {
-    wrapper: 'border-rose-500/50 bg-rose-950/35',
-    badge: 'text-rose-300',
-    defaultTitle: 'Anti-patrón común',
+    boxStyle: 'border-color: var(--accent-2-border); background-color: var(--accent-2-soft);',
+    badgeStyle: 'color: var(--accent-2);',
+    defaultTitle: 'Riesgo / Anti-patrón',
   },
   takeaway: {
-    wrapper: 'border-emerald-500/50 bg-emerald-950/35',
-    badge: 'text-emerald-300',
-    defaultTitle: 'Takeaway',
+    boxStyle: 'border-color: var(--border); background-color: var(--surface);',
+    badgeStyle: 'color: var(--accent);',
+    defaultTitle: 'Conclusión',
   },
 } as const
 
@@ -34,11 +34,14 @@ const current = computed(() => styleMap[props.type])
 </script>
 
 <template>
-  <div :class="['rounded-xl border px-4 py-3 text-left text-sm shadow-sm', current.wrapper]">
-    <div :class="['mb-1 text-xs font-bold uppercase tracking-wider', current.badge]">
+  <div class="rounded-xl border px-4 py-3 text-left text-sm shadow-sm" :style="current.boxStyle">
+    <div
+      class="mb-1 text-xs font-bold uppercase tracking-wider"
+      :style="`${current.badgeStyle} font-family: var(--font-title);`"
+    >
       {{ title || current.defaultTitle }}
     </div>
-    <div class="text-slate-100 leading-snug">
+    <div class="leading-snug" style="color: var(--text);">
       <slot />
     </div>
   </div>

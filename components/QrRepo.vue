@@ -14,22 +14,26 @@ withDefaults(
 </script>
 
 <template>
-  <div class="inline-flex flex-col items-center gap-2 rounded-xl border border-slate-700/80 bg-slate-900/85 p-4 shadow-lg">
-    <div class="rounded-lg bg-white p-2.5 shadow-inner">
+  <div
+    class="inline-flex flex-col items-center gap-2 rounded-xl border p-4 shadow-lg"
+    style="border-color: var(--border); background-color: var(--surface);"
+  >
+    <div class="rounded-lg p-2.5 shadow-inner" style="background-color: var(--white);">
       <img
         src="/qr-repo.svg"
         :alt="`Código QR hacia ${url}`"
         :class="[sizeClass, 'block select-none']"
       >
     </div>
-    <span class="text-xs font-semibold text-cyan-300">
+    <span class="text-xs font-semibold" style="color: var(--accent);">
       {{ label }}
     </span>
     <a
       :href="url"
       target="_blank"
       rel="noopener noreferrer"
-      class="text-[11px] text-slate-300 underline decoration-slate-500 underline-offset-2 hover:text-cyan-300"
+      class="text-[11px] underline underline-offset-2"
+      style="color: var(--muted);"
     >
       {{ url }}
     </a>

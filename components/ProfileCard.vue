@@ -32,36 +32,40 @@ withDefaults(
 </script>
 
 <template>
-  <div class="rounded-xl border border-slate-700/80 bg-slate-900/85 p-5 text-left shadow-lg">
-    <div class="flex flex-col gap-1 border-b border-slate-700/70 pb-3">
-      <h3 class="m-0 text-xl font-bold text-cyan-300">
+  <div
+    class="rounded-xl border p-5 text-left shadow-lg"
+    style="border-color: var(--border); background-color: var(--surface);"
+  >
+    <div class="flex flex-col gap-1 border-b pb-3" style="border-color: var(--border);">
+      <h3 class="m-0 text-xl font-bold" style="color: var(--accent); font-family: var(--font-title);">
         {{ name }}
       </h3>
-      <p class="m-0 text-sm font-medium text-slate-200">
+      <p class="m-0 text-sm font-medium" style="color: var(--text);">
         {{ role }}
       </p>
-      <p class="m-0 text-xs text-slate-400">
+      <p class="m-0 text-xs" style="color: var(--muted);">
         {{ education }}
       </p>
     </div>
 
-    <ul class="my-3 space-y-1.5 pl-4 text-sm text-slate-200">
+    <ul class="my-3 space-y-1.5 pl-4 text-sm" style="color: var(--text);">
       <li v-for="item in highlights" :key="item">
         {{ item }}
       </li>
     </ul>
 
-    <div class="mt-3 grid grid-cols-2 gap-2 border-t border-slate-700/70 pt-3 text-xs">
+    <div class="mt-3 grid grid-cols-2 gap-2 border-t pt-3 text-xs" style="border-color: var(--border);">
       <a
         v-for="social in socials"
         :key="social.label"
         :href="social.url"
         target="_blank"
         rel="noopener noreferrer"
-        class="flex items-center justify-between rounded-lg border border-slate-700/60 bg-slate-800/70 px-3 py-1.5 text-slate-200 no-underline transition hover:border-cyan-400/70 hover:text-cyan-300"
+        class="flex items-center justify-between rounded-lg border px-3 py-1.5 no-underline transition"
+        style="border-color: var(--border); background-color: var(--surface-elevated); color: var(--text);"
       >
-        <span class="font-semibold text-cyan-300">{{ social.label }}</span>
-        <span class="truncate pl-2 text-slate-300">{{ social.handle }}</span>
+        <span class="font-semibold" style="color: var(--accent);">{{ social.label }}</span>
+        <span class="truncate pl-2" style="color: var(--muted);">{{ social.handle }}</span>
       </a>
     </div>
   </div>

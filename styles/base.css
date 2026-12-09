@@ -1,0 +1,96 @@
+.slidev-layout {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  padding: 2.5rem 3.25rem 3.25rem;
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  font-family: var(--font-title);
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.slidev-layout h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 2px solid var(--border);
+  position: relative;
+}
+
+.slidev-layout h1::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 4.5rem;
+  height: 2px;
+  background-color: var(--accent);
+}
+
+.slidev-layout p,
+.slidev-layout li {
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.slidev-layout strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.slidev-layout code,
+.slidev-layout pre {
+  font-family: var(--font-mono);
+}
+
+.slidev-layout :not(pre) > code {
+  background-color: var(--surface);
+  color: var(--accent);
+  padding: 0.12rem 0.38rem;
+  border-radius: 0.3rem;
+  border: 1px solid var(--border);
+  font-size: 0.88em;
+}
+
+.slidev-layout pre.shiki {
+  background-color: var(--surface) !important;
+  border: 1px solid var(--border);
+  border-radius: 0.65rem;
+  padding: 0.9rem 1.1rem;
+}
+
+.slidev-layout table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.slidev-layout th {
+  font-family: var(--font-title);
+  text-align: left;
+  color: var(--accent);
+  border-bottom: 2px solid var(--border);
+  padding: 0.6rem 0.75rem;
+  font-weight: 600;
+}
+
+.slidev-layout td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.55rem 0.75rem;
+  color: var(--text);
+}
+
+.slidev-layout a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.slidev-layout a:hover {
+  text-decoration: underline;
+}
