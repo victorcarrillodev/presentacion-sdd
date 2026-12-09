@@ -32,7 +32,7 @@ layout: statement
 </div>
 
 <!--
-Tiempo: 4 min
+Tiempo: 3 min
 Qué decir: Soy Víctor Manuel Carrillo Rojas, egresado de la Universidad UNIVER y desarrollador fullstack freelancer con más de 5 años de experiencia, incluyendo sistemas municipales en Tlaquepaque como Ordenamiento Territorial y Conciliación Bancaria.
 Qué enfatizar: Lo que veremos hoy nace de problemas reales al programar con IA.
 -->
@@ -101,7 +101,7 @@ layout: statement
 </div>
 
 <!--
-Tiempo: 3 min
+Tiempo: 2 min
 Qué decir: Antes de hablar de SDD, alineemos cuatro palabras que escucharemos toda la sesión: prompt, LLM, contexto y agente.
 Qué enfatizar: La diferencia clave es que un agente ejecuta acciones en tu proyecto, no solo chatea.
 -->
@@ -110,24 +110,59 @@ Qué enfatizar: La diferencia clave es que un agente ejecuta acciones en tu proy
 layout: statement
 ---
 
-<span class="slide-kicker">Glosario · Parte 2</span>
+<span class="slide-kicker">Glosario · Parte 2 · Entorno base</span>
 
-# Tres términos clave del desarrollo guiado por especificaciones
+# Tres herramientas esenciales donde vive y corre tu código
 
 <div class="grid grid-cols-3 gap-5 mt-5">
-  <CalloutBox type="concept" title="Spec (Especificación)">
-    Documento claro que describe <strong>qué</strong> debe hacer el software y <strong>por qué</strong>, antes de programar.
+  <CalloutBox type="concept" title="Terminal (CLI)">
+    Pantalla de texto donde escribes comandos directos para ejecutar programas, pruebas y agentes.
+  </CalloutBox>
+  <CalloutBox type="takeaway" title="Git">
+    Sistema local de control de versiones: guarda un historial de cada cambio y te deja volver atrás.
+  </CalloutBox>
+  <CalloutBox type="concept" title="GitHub">
+    Plataforma en la nube para alojar tus repositorios de Git, colaborar en equipo y compartir código.
+  </CalloutBox>
+</div>
+
+<!--
+Tiempo: 2 min
+Qué decir: Para trabajar con agentes de IA necesitamos ubicar estas tres piezas: la terminal para ejecutar comandos, Git para guardar versiones sin miedo a romper nada, y GitHub para respaldar y compartir el repositorio.
+Qué enfatizar: Git vive en tu computadora; GitHub es donde lo subes y colaboras.
+-->
+
+---
+layout: statement
+---
+
+<span class="slide-kicker">Glosario · Parte 3 · Ecosistema SDD</span>
+
+# Cinco conceptos clave que estructuran el trabajo con agentes
+
+<div class="grid grid-cols-3 gap-4 mt-3">
+  <CalloutBox type="concept" title="Spec">
+    Documento que define <strong>qué</strong> construimos y <strong>por qué</strong> antes de programar.
   </CalloutBox>
   <CalloutBox type="takeaway" title="Markdown (.md)">
-    Formato de texto plano con títulos, listas y código que entienden igual humanos y agentes.
+    Texto plano con estructura simple que leen igual personas y agentes.
   </CalloutBox>
-  <CalloutBox type="concept" title="Notación EARS">
-    Plantillas simples para escribir requisitos sin ambigüedades y fáciles de probar.
+  <CalloutBox type="concept" title="EARS">
+    Plantillas claras para redactar requisitos sin ambigüedades.
+  </CalloutBox>
+</div>
+
+<div class="grid grid-cols-2 gap-4 mt-4">
+  <CalloutBox type="takeaway" title="Skills">
+    Manuales reutilizables en Markdown que enseñan procedimientos exactos al agente bajo demanda.
+  </CalloutBox>
+  <CalloutBox type="concept" title="MCPs">
+    Conectores estándar que enlazan al agente con herramientas externas como documentación o navegador.
   </CalloutBox>
 </div>
 
 <!--
 Tiempo: 3 min
-Qué decir: Con estos tres conceptos ya tenemos el vocabulario completo: Spec, Markdown y EARS. Ahora sí entramos al corazón del taller.
-Qué enfatizar: Ninguno requiere herramientas complejas; son archivos de texto claros.
+Qué decir: Con estos cinco términos cerramos el glosario: Spec, Markdown y EARS para definir el proyecto, y Skills junto con MCPs para darle habilidades y herramientas reales al agente.
+Qué enfatizar: Ahora todos hablamos el mismo idioma; entramos de lleno a SDD.
 -->
