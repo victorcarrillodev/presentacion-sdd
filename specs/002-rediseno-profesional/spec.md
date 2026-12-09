@@ -1,6 +1,6 @@
 # Especificación 002 — Rediseño Profesional de la Presentación del Taller de SDD
 
-> **Estado:** Lista para planificación  
+> **Estado:** Implementada / Cerrada (2026-12-09)  
 > **Reemplaza a:** [001-presentacion-sdd-mvp](../001-presentacion-sdd-mvp/spec.md) (la 001 queda como histórico)  
 > **Documento de gobierno:** [constitution.md](../../docs/constitution.md)
 
