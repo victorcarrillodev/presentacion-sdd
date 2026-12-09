@@ -79,16 +79,16 @@ Qué enfatizar: Todo está ordenado para que cada concepto prepare el siguiente.
 layout: statement
 ---
 
-<span class="slide-kicker">Glosario · Parte 1</span>
+<span class="slide-kicker">Glosario · Parte 1 · IA y agentes</span>
 
-# Cuatro términos básicos para entender cómo trabaja la IA
+# Cuatro conceptos clave para entender modelos y agentes de IA
 
 <div class="grid grid-cols-12 gap-7 items-center mt-2">
   <div class="col-span-6 space-y-3">
-    <p><strong>Prompt:</strong> instrucción en texto que le das a un modelo de IA.</p>
-    <p><strong>LLM:</strong> modelo de lenguaje capaz de leer, razonar y generar texto o código.</p>
-    <p><strong>Contexto:</strong> toda la información que el modelo "ve" en esa conversación.</p>
-    <p><strong>Agente:</strong> IA que además de responder puede leer archivos, editar código y correr comandos.</p>
+    <p><strong>Modelo (LLM):</strong> el "cerebro" de IA que lee, razona y genera texto o código (ej. Claude, GPT, Gemini).</p>
+    <p><strong>Agente:</strong> sistema que usa un modelo y además puede leer archivos, editar código y correr comandos.</p>
+    <p><strong>Prompt:</strong> instrucción en texto que le das al modelo o agente.</p>
+    <p><strong>Contexto:</strong> toda la información que la IA "ve" en esa sesión.</p>
   </div>
   <div class="col-span-6">
     <img
