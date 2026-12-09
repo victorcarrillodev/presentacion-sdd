@@ -2,7 +2,18 @@
   background-color: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
-  padding: 2.5rem 3.25rem 3.25rem;
+  padding: 2.1rem 3rem 3.1rem;
+}
+
+.slide-kicker {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
 }
 
 .slidev-layout h1,
@@ -14,11 +25,11 @@
 }
 
 .slidev-layout h1 {
-  font-size: 2rem;
-  line-height: 1.15;
+  font-size: 2.1rem;
+  line-height: 1.12;
   font-weight: 700;
-  margin-bottom: 1.25rem;
-  padding-bottom: 0.65rem;
+  margin-bottom: 1.1rem;
+  padding-bottom: 0.55rem;
   border-bottom: 2px solid var(--border);
   position: relative;
 }
@@ -28,19 +39,20 @@
   position: absolute;
   left: 0;
   bottom: -2px;
-  width: 4.5rem;
+  width: 5rem;
   height: 2px;
   background-color: var(--accent);
 }
 
 .slidev-layout p,
 .slidev-layout li {
+  font-size: 1.12rem;
   color: var(--text);
-  line-height: 1.5;
+  line-height: 1.48;
 }
 
 .slidev-layout strong {
-  color: var(--text);
+  color: var(--white);
   font-weight: 600;
 }
 
@@ -52,23 +64,25 @@
 .slidev-layout :not(pre) > code {
   background-color: var(--surface);
   color: var(--accent);
-  padding: 0.12rem 0.38rem;
-  border-radius: 0.3rem;
+  padding: 0.14rem 0.42rem;
+  border-radius: 0.32rem;
   border: 1px solid var(--border);
-  font-size: 0.88em;
+  font-size: 0.9em;
 }
 
 .slidev-layout pre.shiki {
   background-color: var(--surface) !important;
   border: 1px solid var(--border);
-  border-radius: 0.65rem;
-  padding: 0.9rem 1.1rem;
+  border-radius: 0.7rem;
+  padding: 0.95rem 1.15rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .slidev-layout table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .slidev-layout th {
@@ -76,13 +90,13 @@
   text-align: left;
   color: var(--accent);
   border-bottom: 2px solid var(--border);
-  padding: 0.6rem 0.75rem;
+  padding: 0.65rem 0.85rem;
   font-weight: 600;
 }
 
 .slidev-layout td {
   border-bottom: 1px solid var(--border);
-  padding: 0.55rem 0.75rem;
+  padding: 0.65rem 0.85rem;
   color: var(--text);
 }
 

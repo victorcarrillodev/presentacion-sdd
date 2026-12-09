@@ -35,10 +35,13 @@ describe('T-02 · Tokens de diseño (RF-01, RNF-06)', () => {
     }
   })
 
-  test('los estilos base usan los tokens', () => {
+  test('los estilos base usan los tokens, definen .slide-kicker y texto base legible (>= 1.05rem)', () => {
     const base = read('styles/base.css')
     expect(base).toContain('var(--accent)')
     expect(base).toContain('var(--bg)')
+    expect(base).toContain('.slide-kicker')
+    const bodySize = base.match(/\.slidev-layout\s+p[\s\S]*?font-size:\s*([\d.]+)rem/)?.[1]
+    expect(Number(bodySize)).toBeGreaterThanOrEqual(1.05)
   })
 })
 

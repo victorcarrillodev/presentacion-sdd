@@ -18,8 +18,8 @@ function findIllustration(name: string): string | undefined {
   return IMAGE_EXTS.map((ext) => `public/illustrations/${name}.${ext}`).find(has)
 }
 
-describe('T-01 · Estructura de la presentación (spec 002)', () => {
-  test('los 7 módulos existen y slides.md los importa en el orden de la narrativa', () => {
+describe('T-01 · Estructura de la presentación (spec 003)', () => {
+  test('los 6 módulos existen y slides.md los importa en el orden de la narrativa', () => {
     const entry = read('slides.md')
     let lastIndex = -1
     for (const mod of MODULES) {
@@ -38,14 +38,14 @@ describe('T-01 · Estructura de la presentación (spec 002)', () => {
     for (const d of DIAGRAMS) expect(has(`components/diagrams/${d}.vue`)).toBe(true)
   })
 
-  test('existen los componentes base y SourceTag', () => {
-    for (const c of ['ProfileCard', 'QrRepo', 'CalloutBox', 'SourceTag']) {
+  test('existen los componentes base, SourceTag y ToolsShowcase', () => {
+    for (const c of ['ProfileCard', 'QrRepo', 'CalloutBox', 'SourceTag', 'ToolsShowcase']) {
       expect(has(`components/${c}.vue`)).toBe(true)
     }
     expect(has('global-bottom.vue')).toBe(true)
   })
 
-  test('existen las 9 ilustraciones (RF-05)', () => {
+  test('existen las 14 ilustraciones (RF-03)', () => {
     for (const name of ILLUSTRATIONS) expect(findIllustration(name)).toBeDefined()
   })
 

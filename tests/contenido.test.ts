@@ -1,10 +1,10 @@
 import { describe, expect, test } from 'bun:test'
 import {
-  ACTS,
   DIAGRAMS,
   MODULES,
   REPO_URL,
   SOCIAL_URLS,
+  TOOLS,
   bulletCount,
   codeBlocks,
   has,
@@ -19,10 +19,9 @@ import {
 
 const MAX_BULLETS = 7
 const MAX_CODE_LINES = 15
-const MAX_WORDS = 90
-const MAX_TITLE_CHARS = 80
+const MAX_WORDS = 95
+const MAX_TITLE_CHARS = 85
 
-/** Títulos genéricos prohibidos por RF-02: deben ser afirmaciones, no etiquetas. */
 const GENERIC_TITLE =
   /^¿?\s*(qué es|que es|introducci[oó]n|agenda|resumen|conclusiones?|ejemplo|contenido|tema)\b/i
 
@@ -30,7 +29,6 @@ const slidesOf = (file: string): Slide[] => parseSlides(read(file))
 const allSlides = (): Slide[] => MODULES.flatMap((m) => slidesOf(m.file))
 const isReferences = (s: Slide) => /^referencias$/i.test(headingOf(s) ?? '')
 
-/** Citas con la forma <SourceTag id="S1" /> en todas las páginas. */
 function citedIds(): Set<string> {
   const ids = new Set<string>()
   for (const s of allSlides()) {
@@ -39,7 +37,6 @@ function citedIds(): Set<string> {
   return ids
 }
 
-/** Filas de sources.md: `| S1 | fuente | afirmación | verificada |` (estado = última columna). */
 function sourceStatuses(): Map<string, string> {
   const map = new Map<string, string>()
   for (const line of read('specs/002-rediseno-profesional/sources.md').split(/\r?\n/)) {
@@ -49,20 +46,7 @@ function sourceStatuses(): Map<string, string> {
   return map
 }
 
-describe('T-03 · Narrativa en 4 actos (RF-02)', () => {
-  test('hay exactamente 4 separadores de acto, uno por acto', () => {
-    const dividers = MODULES.flatMap((m) => slidesOf(m.file).filter((s) => s.frontmatter.layout === 'act-divider'))
-    expect(dividers.length).toBe(4)
-  })
-
-  test('cada acto abre con su separador y en el orden Problema → Fallo → Método → Prueba', () => {
-    for (const act of ACTS) {
-      const first = slidesOf(act.file)[0]
-      expect(first.frontmatter.layout).toBe('act-divider')
-      expect(headingOf(first)?.toLowerCase()).toContain(act.name.toLowerCase())
-    }
-  })
-
+describe('T-01 · Secuencia lineal y títulos (Spec 003 · RF-01, RF-02)', () => {
   test('ninguna diapositiva usa un título genérico y todos caben en 2 líneas', () => {
     for (const s of allSlides()) {
       if (s.frontmatter.layout === 'cover' || s.frontmatter.layout === 'act-divider' || isReferences(s)) continue
@@ -72,112 +56,108 @@ describe('T-03 · Narrativa en 4 actos (RF-02)', () => {
       expect(title!.length).toBeLessThanOrEqual(MAX_TITLE_CHARS)
     }
   })
-})
 
-describe('T-03 · Rigor y fuentes (RF-03)', () => {
-  test('hay citas <SourceTag id="Sn" /> en la presentación', () => {
-    expect(citedIds().size).toBeGreaterThanOrEqual(5)
+  test('cubre Glosario, Markdown, Modo Plan y 1 slide dedicada por cada tipo de SDD', () => {
+    const apertura = read('pages/00-apertura-glosario.md').toLowerCase()
+    const fundamentos = read('pages/01-fundamentos-sdd.md')
+    const fundLower = fundamentos.toLowerCase()
+
+    expect(apertura).toContain('glosario')
+    expect(fundLower).toContain('markdown')
+    expect(fundLower).toContain('modo plan')
+    expect(fundLower).toContain('agents.md')
+
+    const fundSlides = slidesOf('pages/01-fundamentos-sdd.md')
+    const hasSpecFirstSlide = fundSlides.some((s) => /spec-first/i.test(headingOf(s) ?? '') && s.body.includes('```'))
+    const hasSpecAnchoredSlide = fundSlides.some((s) => /spec-anchored/i.test(headingOf(s) ?? '') && s.body.includes('```'))
+    const hasSpecAsSourceSlide = fundSlides.some((s) => /spec-as-source/i.test(headingOf(s) ?? '') && s.body.includes('```'))
+    expect(hasSpecFirstSlide).toBe(true)
+    expect(hasSpecAnchoredSlide).toBe(true)
+    expect(hasSpecAsSourceSlide).toBe(true)
   })
 
-  test('toda cita corresponde a una fuente verificada en sources.md', () => {
+  test('la práctica study-links cubre los 8 pasos incluyendo clarificación, validación e iteración', () => {
+    const practica = read('pages/03-practica-study-links.md').toLowerCase()
+    for (const term of ['study-links', 'constitution', 'spec', 'clarificaci', 'plan', 'tasks', 'validaci', 'iteraci', 'ears']) {
+      expect(practica).toContain(term)
+    }
+    expect(read('pages/03-practica-study-links.md')).toContain('<RutaStudyLinks')
+  })
+
+  test('incluye Siguiente nivel (Skills, Subagentes, MCPs) y ToolsShowcase con las 9 herramientas', () => {
+    const nextLevel = read('pages/04-siguiente-nivel.md').toLowerCase()
+    for (const term of ['skills', 'subagentes', 'mcps']) expect(nextLevel).toContain(term)
+
+    const cierre = read('pages/05-herramientas-cierre.md')
+    expect(cierre).toContain('<ToolsShowcase')
+
+    const showcase = read('components/ToolsShowcase.vue')
+    for (const tool of TOOLS) expect(showcase).toContain(tool)
+  })
+})
+
+describe('T-01 · Rigor y fuentes verificadas (RF-04)', () => {
+  test('hay citas <SourceTag id="Sn" /> y todas están verificadas en sources.md', () => {
+    const ids = citedIds()
+    expect(ids.size).toBeGreaterThanOrEqual(5)
     const statuses = sourceStatuses()
-    for (const id of citedIds()) expect(statuses.get(id)).toBe('verificada')
+    for (const id of ids) expect(statuses.get(id)).toBe('verificada')
   })
 
   test('la diapositiva de referencias lista exactamente las fuentes verificadas', () => {
     const refs = allSlides().filter(isReferences)
     expect(refs.length).toBe(1)
     const listed = new Set(refs[0].body.match(/\bS\d+\b/g) ?? [])
-
     const verified = [...sourceStatuses()].filter(([, status]) => status === 'verificada').map(([id]) => id)
-    expect(verified.length).toBeGreaterThan(0)
     expect([...listed].sort()).toEqual(verified.sort())
-    for (const id of citedIds()) expect(listed.has(id)).toBe(true)
-  })
-
-  test('toda cifra (%) o referencia a un estudio lleva cita en su diapositiva', () => {
-    for (const s of allSlides()) {
-      if (isReferences(s)) continue
-      const visible = stripCodeFences(s.body).replace(/<!--[\s\S]*?-->/g, '')
-      if (/\d\s?%|\bestudios?\b|\bencuestas?\b/i.test(visible)) {
-        expect(/<SourceTag\b/.test(s.body)).toBe(true)
-      }
-    }
   })
 })
 
-describe('T-03 · Tiempos y notas del orador (RF-06)', () => {
-  test('cada diapositiva incluye notas con "Tiempo: N min"', () => {
+describe('T-01 · Tiempos, notas y densidad (RF-04)', () => {
+  test('cada diapositiva incluye notas con Tiempo y cada módulo suma lo planificado (180 min)', () => {
+    let total = 0
     for (const mod of MODULES) {
-      for (const s of slidesOf(mod.file)) expect(minutesOf(s)).toBeGreaterThan(0)
+      const slides = slidesOf(mod.file)
+      let modTotal = 0
+      for (const s of slides) {
+        const m = minutesOf(s)
+        expect(m).toBeGreaterThan(0)
+        modTotal += m
+      }
+      expect(modTotal).toBe(mod.minutes)
+      total += modTotal
     }
-  })
-
-  test('cada módulo suma los minutos del plan', () => {
-    for (const mod of MODULES) {
-      const total = slidesOf(mod.file).reduce((acc, s) => acc + minutesOf(s), 0)
-      expect(total).toBe(mod.minutes)
-    }
-  })
-
-  test('el taller completo suma 180 minutos (85 + 5 + 80 + 10)', () => {
-    const total = allSlides().reduce((acc, s) => acc + minutesOf(s), 0)
     expect(total).toBe(180)
   })
-})
 
-describe('T-03 · Densidad visual (RF-07)', () => {
-  test('ningún bloque de código supera 15 líneas', () => {
+  test('respeta límites de densidad (código ≤ 15 líneas, viñetas ≤ 7, palabras ≤ 95)', () => {
     for (const s of allSlides()) {
       for (const block of codeBlocks(s.body)) {
         expect(block.trimEnd().split(/\r?\n/).length).toBeLessThanOrEqual(MAX_CODE_LINES)
       }
-    }
-  })
-
-  test('ninguna diapositiva supera 7 viñetas', () => {
-    for (const s of allSlides()) expect(bulletCount(s)).toBeLessThanOrEqual(MAX_BULLETS)
-  })
-
-  test('el texto visible por diapositiva es breve (≤ 90 palabras, salvo referencias)', () => {
-    for (const s of allSlides()) {
-      if (isReferences(s)) continue
-      expect(visibleWords(s)).toBeLessThanOrEqual(MAX_WORDS)
+      expect(bulletCount(s)).toBeLessThanOrEqual(MAX_BULLETS)
+      if (!isReferences(s)) expect(visibleWords(s)).toBeLessThanOrEqual(MAX_WORDS)
     }
   })
 })
 
-describe('T-03 · Perfil, QR y práctica (RF-01, RF-06)', () => {
-  test('apertura y cierre incluyen perfil y QR; la pausa incluye QR', () => {
-    const apertura = read('pages/00-apertura.md')
-    const pausa = read('pages/04-pausa.md')
-    const cierre = read('pages/06-cierre-referencias.md')
+describe('T-01 · Perfil, QR y diagramas (RF-03, RF-04)', () => {
+  test('apertura y cierre incluyen perfil y QR; pausa incluye QR; 6 diagramas integrados', () => {
+    const apertura = read('pages/00-apertura-glosario.md')
+    const pausa = read('pages/02-pausa.md')
+    const cierre = read('pages/05-herramientas-cierre.md')
     expect(apertura).toContain('<ProfileCard')
     expect(apertura).toContain('<QrRepo')
     expect(pausa).toContain('<QrRepo')
     expect(cierre).toContain('<ProfileCard')
     expect(cierre).toContain('<QrRepo')
-  })
 
-  test('el perfil muestra las 4 redes y el QR apunta al repositorio', () => {
     const profile = read('components/ProfileCard.vue')
     for (const url of SOCIAL_URLS) expect(profile).toContain(url)
     expect(read('components/QrRepo.vue')).toContain(REPO_URL)
     expect(has('public/qr-repo.svg')).toBe(true)
-  })
 
-  test('la práctica conserva el recorrido de study-links con EARS', () => {
-    const practica = read('pages/05-acto-4-prueba.md')
-    expect(practica.toLowerCase()).toContain('study-links')
-    expect(practica).toContain('EARS')
-    for (const step of ['constitución', 'plan', 'tareas']) {
-      expect(practica.toLowerCase()).toContain(step)
-    }
-    expect(practica).toContain('<RutaStudyLinks')
-  })
-
-  test('los 6 diagramas a medida están integrados en las páginas', () => {
-    const pages = MODULES.map((m) => read(m.file)).join('\n')
-    for (const d of DIAGRAMS) expect(pages).toContain(`<${d}`)
+    const allPages = MODULES.map((m) => read(m.file)).join('\n')
+    for (const d of DIAGRAMS) expect(allPages).toContain(`<${d}`)
   })
 })

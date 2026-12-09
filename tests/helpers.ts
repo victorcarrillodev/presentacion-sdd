@@ -3,23 +3,26 @@ import { join, relative } from 'node:path'
 
 export const ROOT = process.cwd()
 
-/** Módulos de la spec 002 (plan §4). `minutes` suma 180. */
+/** Módulos de la spec 003 (plan §1). `minutes` suma 180. */
 export const MODULES = [
-  { file: 'pages/00-apertura.md', minutes: 10 },
-  { file: 'pages/01-acto-1-problema.md', minutes: 15 },
-  { file: 'pages/02-acto-2-fallo.md', minutes: 20 },
-  { file: 'pages/03-acto-3-metodo.md', minutes: 40 },
-  { file: 'pages/04-pausa.md', minutes: 5 },
-  { file: 'pages/05-acto-4-prueba.md', minutes: 80 },
-  { file: 'pages/06-cierre-referencias.md', minutes: 10 },
+  { file: 'pages/00-apertura-glosario.md', minutes: 15 },
+  { file: 'pages/01-fundamentos-sdd.md', minutes: 55 },
+  { file: 'pages/02-pausa.md', minutes: 5 },
+  { file: 'pages/03-practica-study-links.md', minutes: 75 },
+  { file: 'pages/04-siguiente-nivel.md', minutes: 15 },
+  { file: 'pages/05-herramientas-cierre.md', minutes: 15 },
 ] as const
 
-/** Los 4 actos, en orden narrativo: Problema → Fallo → Método → Prueba. */
-export const ACTS = [
-  { file: 'pages/01-acto-1-problema.md', name: 'Problema' },
-  { file: 'pages/02-acto-2-fallo.md', name: 'Fallo' },
-  { file: 'pages/03-acto-3-metodo.md', name: 'Método' },
-  { file: 'pages/05-acto-4-prueba.md', name: 'Prueba' },
+export const TOOLS = [
+  'Codex',
+  'ChatGPT',
+  'Claude',
+  'Pi',
+  'OpenCode',
+  'Herd Desktop',
+  'VS Code',
+  'Antigravity',
+  'Neovim',
 ] as const
 
 export const LAYOUTS = ['cover', 'statement', 'act-divider', 'diagram'] as const
@@ -43,6 +46,11 @@ export const ILLUSTRATIONS = [
   'metafora-memoria',
   'metafora-tareas',
   'cierre',
+  'glosario',
+  'markdown',
+  'modo-plan',
+  'iteracion',
+  'siguiente-nivel',
 ] as const
 
 export const REPO_URL = 'https://github.com/victorcarrillodev/presentacion-sdd'
