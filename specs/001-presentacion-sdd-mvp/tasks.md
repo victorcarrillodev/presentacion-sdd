@@ -10,12 +10,12 @@ Lista de tareas atómicas (máx. 20–30 min cada una) ordenadas por dependencia
 
 ## Fase 1: Infraestructura Base y Assets
 
-- [ ] **T-01 — Inicializar proyecto Slidev y dependencias de QA visual** *(~20 min)*
+- [x] **T-01 — Inicializar proyecto Slidev y dependencias de QA visual** *(~20 min)*
   - **Cubre:** Infraestructura del Plan, `RNF-02`
-  - **Descripción:** Crear `package.json` con Slidev y `playwright-chromium` usando `pnpm`, configurando los scripts `dev`, `build` y `export`.
-  - **Hecho cuando:** `pnpm install` finaliza sin errores y `pnpm exec slidev --version` responde correctamente en terminal.
+  - **Descripción:** Crear `package.json` con Slidev y `playwright-chromium` usando `bun`, configurando los scripts `dev`, `build` y `export`.
+  - **Hecho cuando:** `bun install` finaliza sin errores y `bunx slidev --version` responde correctamente en terminal.
 
-- [ ] **T-02 — Generar código QR estático permanente hacia el repositorio** *(~15 min)*
+- [x] **T-02 — Generar código QR estático permanente hacia el repositorio** *(~15 min)*
   - **Cubre:** `RF-01`, `RNF-04`
   - **Descripción:** Generar `public/qr-repo.svg` de forma local y determinista apuntando directamente a `https://github.com/victorcarrillodev/presentacion-sdd` (sin acortadores externos), con margen silencioso (*quiet zone*) adecuado.
   - **Hecho cuando:** El archivo `public/qr-repo.svg` existe, es un SVG válido y al escanearlo abre exactamente `https://github.com/victorcarrillodev/presentacion-sdd`.
