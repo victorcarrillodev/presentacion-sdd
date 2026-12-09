@@ -40,14 +40,13 @@
       <section data-module="Inicio" data-hide-hud="true">
         <div class="cover-slide">
           <div>
-            <div class="cover-kicker">Conferencia Técnica · 3 Horas (180 Min)</div>
             <h1 class="cover-title">Spec-Driven Development</h1>
             <p class="cover-topic">
               Del TDD clásico y el Vibe Coding a la ingeniería guiada por especificaciones con agentes de IA
             </p>
             <div class="cover-intro">
               <p>Cuando la IA genera código en segundos, el verdadero diferencial pasa a ser especificar con precisión qué construir y cómo verificarlo.</p>
-              <p>En esta conferencia recorreremos la evolución desde TDD y sus variantes hasta un flujo aplicable con constitution, spec, plan y tasks.</p>
+              <p>En esta presentación recorreremos la evolución desde TDD y sus variantes hasta un flujo aplicable con constitution, spec, plan y tasks.</p>
             </div>
           </div>
           <div class="cover-footer">
@@ -56,13 +55,13 @@
               <div class="cover-author">Víctor Manuel Carrillo Rojas</div>
             </div>
             <div class="cover-format">
-              Formato: Conferencia y taller práctico · 42 diapositivas
+              Spec-Driven Development · 46 diapositivas
             </div>
           </div>
         </div>
         <aside class="notes">
-          [00:00 - 00:03] Bienvenidos. Soy Víctor Manuel Carrillo Rojas y durante las próximas 3 horas vamos a hablar de Spec-Driven Development (SDD).
-          Lee la introducción de 2 líneas para fijar el tema: la velocidad de generación cambió, pero la necesidad de especificar y verificar se volvió el centro de la ingeniería.
+          [00:00 - 00:03] Bienvenidos. Soy Víctor Manuel Carrillo Rojas.
+          Lee la introducción de 2 líneas para enmarcar la sesión: la generación de código dejó de ser lenta, ahora la claridad al especificar y verificar marca la diferencia.
           Pulsa S si estás en servidor local para ver notas y cronómetro.
         </aside>
       </section>
@@ -70,7 +69,7 @@
       <!-- Slide 2: Agenda -->
       <section data-module="Apertura · Agenda" data-time="180 min totales">
         <div class="slide-header">
-          <h2>Hoja de Ruta de las 3 Horas</h2>
+          <h2>Hoja de Ruta de la Sesión</h2>
           <span class="meta-tag">180 Minutos</span>
         </div>
         <div class="timeline">
@@ -82,24 +81,24 @@
             </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-time">25 min</div>
+            <div class="timeline-time">20 min</div>
             <div class="timeline-body">
               <h4>Bloque 1 · Cómo trabajábamos con TDD</h4>
               <p>Las 3 leyes, Red-Green-Refactor, fortalezas y límites.</p>
             </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-time">25 min</div>
+            <div class="timeline-time">20 min</div>
             <div class="timeline-body">
               <h4>Bloque 2 · La Era del Vibe Coding</h4>
-              <p>Karpathy, cuándo funciona y el Muro del 80% en producción.</p>
+              <p>Karpathy, para qué sirve y el Muro del 80% en producción.</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-time">20 min</div>
             <div class="timeline-body">
-              <h4>Bloque 3 · TDD y Variantes *DD</h4>
-              <p>Chicago vs Londres, BDD, ATDD, DDD y Contract-First.</p>
+              <h4>Bloque 3 · Variantes *DD y SDLC Clásico</h4>
+              <p>Chicago/Londres, BDD, ATDD, DDD, Contract-DD y puente SDLC.</p>
             </div>
           </div>
           <div class="timeline-item" style="border-color: #fde68a; background: #fffbeb;">
@@ -110,33 +109,32 @@
             </div>
           </div>
           <div class="timeline-item">
-            <div class="timeline-time">35 min</div>
+            <div class="timeline-time">45 min</div>
             <div class="timeline-body">
-              <h4>Bloque 4 · Spec-Driven Development</h4>
-              <p><code>constitution</code>, <code>spec</code>, <code>/clarify</code>, <code>plan</code>, <code>tasks</code> y SDD+TDD.</p>
+              <h4>Bloque 4 · SDD: Taxonomía, EARS y Artefactos</h4>
+              <p>3 tipos de SDD, <code>AGENTS.md</code>, EARS, flujo completo y 8 prompts.</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-time">30 min</div>
             <div class="timeline-body">
-              <h4>Bloque 5 · Ejemplo End-to-End: ConfPass</h4>
-              <p>Del prompt vago al código verificado y cambio de requisito.</p>
+              <h4>Bloque 5 · Práctica Real: habits-cli</h4>
+              <p>De la constitución y <code>RF-1..11</code> a <code>pytest</code> y validación RF por RF.</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-time">25 min</div>
             <div class="timeline-body">
-              <h4>Bloque 6 · Anti-patrones, Taller y Cierre</h4>
-              <p>Trampas, proyectos legacy, ejercicio en parejas y Q&amp;A.</p>
+              <h4>Bloque 6 · Siguiente Nivel, Taller y Cierre</h4>
+              <p>Modo Plan, Skills, anti-patrones, legacy, ejercicio y Q&amp;A.</p>
             </div>
           </div>
         </div>
         <div class="callout mt-md">
-          <strong>Ritmo de la sesión:</strong> 10 + 25 + 25 + 20 + 10 (pausa) + 35 + 30 + 25 = <strong>180 minutos exactos</strong>. Preguntas breves al final de cada bloque y Q&amp;A abierto al cierre.
+          <strong>Ritmo total:</strong> 10 + 20 + 20 + 20 + 10 (pausa) + 45 + 30 + 25 = <strong>180 minutos exactos</strong>.
         </div>
         <aside class="notes">
-          [00:03 - 00:06] Repasa rápidamente la agenda para dar claridad de tiempos y expectativas.
-          Recalca la pausa de 10 minutos justo después de las variantes *DD y el taller práctico de 15 minutos en el bloque final.
+          [00:03 - 00:06] Repasa la agenda por bloques. Destaca que en la segunda mitad veremos tanto la teoría (taxonomía SDD, notación EARS, prompts) como un proyecto real completo (`habits-cli`) y un taller en parejas.
         </aside>
       </section>
 
@@ -173,31 +171,30 @@
           <strong>Pregunta rompehielos:</strong> ¿Cuántos han pedido algo a un asistente de IA, funcionó en el primer intento... y rompió otra cosa que ya funcionaba?
         </div>
         <aside class="notes">
-          [00:06 - 00:10] Lanza la pregunta rompehielos al público para conectar con su experiencia real.
-          Enfatiza que este cambio no invalida la ingeniería clásica (TDD, DDD, arquitectura); la vuelve más indispensable que nunca.
+          [00:06 - 00:10] Lanza la pregunta rompehielos para conectar con el dolor cotidiano del desarrollo asistido por IA.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 1: CÓMO TRABAJÁBAMOS CON TDD (25 min · Slides 4–8)
+           BLOQUE 1: CÓMO TRABAJÁBAMOS CON TDD (20 min · Slides 4–8)
            ================================================================= -->
 
       <!-- Slide 4: Divisor Bloque 1 -->
-      <section data-module="Bloque 1 · TDD Clásico" data-time="25 min">
+      <section data-module="Bloque 1 · TDD Clásico" data-time="20 min">
         <div class="section-divider">
           <div class="section-number">01</div>
           <div class="section-rule"></div>
-          <div class="section-kicker">Bloque 01 · 25 Minutos</div>
+          <div class="section-kicker">Bloque 01 · 20 Minutos</div>
           <h1>Cómo trabajábamos con TDD</h1>
           <p>Antes de la IA generativa, nuestra red de seguridad y brújula de diseño eran las pruebas automatizadas.</p>
         </div>
         <aside class="notes">
-          [00:10 - 00:11] Transición al Bloque 1. Pregunta en sala quién practica TDD de forma habitual vs ocasional vs nunca.
+          [00:10 - 00:11] Transición al Bloque 1. Sondea en la sala quién practica TDD habitualmente.
         </aside>
       </section>
 
       <!-- Slide 5: ¿Qué es TDD realmente? -->
-      <section data-module="Bloque 1 · ¿Qué es TDD?" data-time="00:11 – 00:17">
+      <section data-module="Bloque 1 · ¿Qué es TDD?" data-time="00:11 – 00:15">
         <div class="slide-header">
           <h2>¿Qué es TDD realmente?</h2>
           <span class="meta-tag">Kent Beck · Robert C. Martin</span>
@@ -225,12 +222,12 @@
           </div>
         </div>
         <aside class="notes">
-          [00:11 - 00:17] Desmonta el mito de que TDD es "hacer tests". Explica que Kent Beck lo popularizó como una herramienta de diseño y manejo del miedo al cambio.
+          [00:11 - 00:15] Desmonta el mito de que TDD es solo "escribir tests": es diseño guiado desde el consumidor de la API.
         </aside>
       </section>
 
       <!-- Slide 6: El Ciclo Red-Green-Refactor -->
-      <section data-module="Bloque 1 · Red-Green-Refactor" data-time="00:17 – 00:24">
+      <section data-module="Bloque 1 · Red-Green-Refactor" data-time="00:15 – 00:21">
         <div class="slide-header">
           <h2>El Ciclo Red → Green → Refactor</h2>
           <span class="meta-tag badge-green">El Motor de TDD</span>
@@ -293,47 +290,46 @@ export function applyDiscount(price: number, off: number): number {
           </div>
         </div>
         <aside class="notes">
-          [00:17 - 00:24] Recorre el ejemplo de applyDiscount paso a paso.
-          Subraya por qué ver el RED real importa: si un test pasa a la primera sin código, o si falla por un error de sintaxis, el test no prueba nada.
+          [00:15 - 00:21] Recorre el ejemplo paso a paso. Subraya la importancia de observar el fallo RED real por la aserción esperada antes de escribir producción.
         </aside>
       </section>
 
       <!-- Slide 7: Fortalezas vs Fricciones de TDD -->
-      <section data-module="Bloque 1 · Fortalezas y Fricciones" data-time="00:24 – 00:30">
+      <section data-module="Bloque 1 · Fortalezas y Fricciones" data-time="00:21 – 00:26">
         <div class="slide-header">
-          <h2>TDD en la Práctica: Lo Bueno y lo Difícil</h2>
+          <h2>TDD en la Práctica: Lo Bueno y el Punto Ciego</h2>
           <span class="meta-tag badge-amber">Balance Honesto</span>
         </div>
         <div class="grid-2">
           <div class="card card-soft-green card-accent-green">
             <h3>Lo que TDD resolvió brillantemente</h3>
             <ul class="mt-sm">
-              <li><strong>Confianza al refactorizar:</strong> puedes limpiar código legado sabiendo si rompiste algo en segundos.</li>
+              <li><strong>Confianza al refactorizar:</strong> limpias código legado sabiendo en segundos si algo se rompió.</li>
               <li><strong>Interfaces limpias:</strong> fuerza funciones pequeñas, puras y con dependencias explícitas.</li>
-              <li><strong>Documentación ejecutable:</strong> los tests muestran ejemplos reales de uso que nunca mienten si pasan.</li>
-              <li><strong>Menos depuración nocturna:</strong> detecta regresiones locales al instante, antes del PR.</li>
+              <li><strong>Documentación ejecutable:</strong> ejemplos reales de uso que nunca mienten mientras pasen.</li>
+              <li><strong>Menos depuración tardía:</strong> detecta regresiones locales al instante.</li>
             </ul>
           </div>
           <div class="card card-soft-red card-accent-red">
             <h3>Dónde dolía en el día a día</h3>
             <ul class="mt-sm">
-              <li><strong>Tests frágiles:</strong> abusar de mocks acoplaba las pruebas al detalle interno, no al comportamiento.</li>
-              <li><strong>Fricción en UI / exploración:</strong> costoso cuando aún no sabes si el producto o el flujo tienen sentido.</li>
+              <li><strong>Tests frágiles:</strong> abusar de mocks acoplaba las pruebas al detalle interno.</li>
+              <li><strong>Fricción exploratoria:</strong> costoso cuando aún no sabes si el producto tiene sentido.</li>
               <li><strong>Ceguera de requisito:</strong> un test verde solo prueba que cumpliste <em>tu interpretación</em>, no la del negocio.</li>
-              <li><strong>Falta de visión de sistema:</strong> cien tests unitarios verdes no garantizan que la arquitectura global sea coherente.</li>
+              <li><strong>Falta de visión de sistema:</strong> cien tests unitarios verdes no garantizan coherencia arquitectónica global.</li>
             </ul>
           </div>
         </div>
         <div class="callout callout-amber mt-md">
-          <strong>Punto ciego clave:</strong> TDD verifica la <em>implementación</em> contra tus aserciones, pero <strong>no captura el contexto arquitectónico ni las decisiones de negocio</strong> antes de empezar a escribir.
+          <strong>Punto ciego clave:</strong> TDD verifica la <em>implementación</em> contra tus aserciones, pero <strong>no captura decisiones de negocio ni arquitectura antes de escribir</strong>.
         </div>
         <aside class="notes">
-          [00:24 - 00:30] Sé honesto con la audiencia: puedes tener 100% de cobertura en código que resuelve el problema equivocado. Esa brecha será clave al hablar de SDD.
+          [00:21 - 00:26] Puedes tener 100% de cobertura en código que resuelve el problema equivocado. Esa brecha justifica el paso hacia SDD.
         </aside>
       </section>
 
       <!-- Slide 8: El Quiebre con los LLMs -->
-      <section data-module="Bloque 1 · El Quiebre" data-time="00:30 – 00:35">
+      <section data-module="Bloque 1 · El Quiebre" data-time="00:26 – 00:30">
         <div class="slide-header">
           <h2>Y entonces llegaron los LLMs...</h2>
           <span class="meta-tag">Inflexión</span>
@@ -364,30 +360,30 @@ export function applyDiscount(price: number, off: number): number {
           <strong>Lección de transición:</strong> Cuando el costo de generar código tiende a cero, <strong>el valor migra hacia la claridad de la especificación y la calidad de la verificación</strong>.
         </div>
         <aside class="notes">
-          [00:30 - 00:35] Cierra el Bloque 1 conectando con el Bloque 2. Como la IA escribe por nosotros, si no forzamos un espacio de pensamiento previo, dejamos de diseñar.
+          [00:26 - 00:30] Como la IA escribe por nosotros, si no forzamos un espacio de especificación previo, dejamos de diseñar.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 2: LA ERA DEL VIBE CODING (25 min · Slides 9–13)
+           BLOQUE 2: LA ERA DEL VIBE CODING (20 min · Slides 9–13)
            ================================================================= -->
 
       <!-- Slide 9: Divisor Bloque 2 -->
-      <section data-module="Bloque 2 · Vibe Coding" data-time="25 min">
+      <section data-module="Bloque 2 · Vibe Coding" data-time="20 min">
         <div class="section-divider">
           <div class="section-number">02</div>
           <div class="section-rule"></div>
-          <div class="section-kicker">Bloque 02 · 25 Minutos</div>
+          <div class="section-kicker">Bloque 02 · 20 Minutos</div>
           <h1>¿Qué es el Vibe Coding?</h1>
-          <p>Velocidad embriagadora en los primeros 30 minutos... y pesadilla silenciosa cuando llega producción.</p>
+          <p>Velocidad embriagadora en los primeros 30 minutos... y deuda exponencial cuando llega producción.</p>
         </div>
         <aside class="notes">
-          [00:35 - 00:36] Inicio del Bloque 2. Pregunta quién ha hecho Vibe Coding recientemente y qué construyó.
+          [00:30 - 00:31] Inicio del Bloque 2. Pregunta quién ha hecho Vibe Coding recientemente.
         </aside>
       </section>
 
       <!-- Slide 10: Definición y Bucle del Vibe Coding -->
-      <section data-module="Bloque 2 · Definición" data-time="00:36 – 00:43">
+      <section data-module="Bloque 2 · Definición" data-time="00:31 – 00:36">
         <div class="slide-header">
           <h2>Definición y Anatomía del Vibe Coding</h2>
           <span class="meta-tag">Andrej Karpathy · Feb 2025</span>
@@ -410,7 +406,7 @@ export function applyDiscount(price: number, off: number): number {
             </defs>
             <rect x="18" y="34" width="175" height="84" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
             <text x="105" y="67" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="15" font-weight="700">1. Prompt Vago</text>
-            <text x="105" y="90" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">“Hazme un dashboard”</text>
+            <text x="105" y="90" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">“Hazme una app de hábitos”</text>
 
             <line x1="193" y1="76" x2="229" y2="76" stroke="#475569" stroke-width="2" marker-end="url(#arr-vibe)"/>
 
@@ -435,47 +431,47 @@ export function applyDiscount(price: number, off: number): number {
           </svg>
         </div>
         <aside class="notes">
-          [00:36 - 00:43] Cita a Karpathy con justicia: él lo definió pensando en proyectos descartables de fin de semana, no en sistemas productivos críticos.
+          [00:31 - 00:36] Karpathy definió el término pensando en proyectos de fin de semana donde no importa olvidar que el código existe. El problema surge al llevar ese bucle a software serio.
         </aside>
       </section>
 
       <!-- Slide 11: Cuándo SÍ brilla el Vibe Coding -->
-      <section data-module="Bloque 2 · Dónde Sí Funciona" data-time="00:43 – 00:48">
+      <section data-module="Bloque 2 · Dónde Sí Funciona" data-time="00:36 – 00:40">
         <div class="slide-header">
-          <h2>No lo demonices: Cuándo SÍ brilla el Vibe Coding</h2>
+          <h2>Para qué SÍ sirve el Vibe Coding</h2>
           <span class="meta-tag badge-green">Uso Inteligente</span>
         </div>
         <p class="slide-subtitle">El Vibe Coding no es “malo”; es una herramienta táctica con un radio de acción muy concreto.</p>
         <div class="grid-2">
           <div class="card card-accent-green">
             <h3>1. Prototipos Descartables</h3>
-            <p>Validar una idea con usuarios o inversores en 2 horas antes de invertir semanas de ingeniería seria.</p>
+            <p>Validar una idea o flujo de usuario en 2 horas antes de invertir semanas de ingeniería real.</p>
           </div>
           <div class="card card-accent-cyan">
             <h3>2. Spikes de Exploración</h3>
-            <p>Probar una librería nueva, un shader, un endpoint externo o una API desconocida para entender cómo responde.</p>
+            <p>Probar una librería nueva, un shader o una API externa desconocida para entender cómo responde.</p>
           </div>
           <div class="card card-accent-indigo">
             <h3>3. Scripts de Un Solo Uso</h3>
-            <p>Migrar un CSV puntual, limpiar logs de un incidente o generar fixtures temporales locales.</p>
+            <p>Transformar un CSV puntual, limpiar logs de un incidente o generar datos de prueba locales.</p>
           </div>
           <div class="card card-accent-amber">
-            <h3>4. Interfaces y Micro-herramientas</h3>
-            <p>Calculadoras internas, visualizadores locales o mockups interactivos que no guardan estado crítico.</p>
+            <h3>4. Demos e Interfaces Rápidas</h3>
+            <p>Calculadoras internas o mockups interactivos sin estado crítico ni reglas de negocio complejas.</p>
           </div>
         </div>
         <div class="callout callout-green mt-md">
-          <strong>Regla de oro del Vibe Coding:</strong> Úsalo siempre que el costo de <em>tirar todo a la basura y empezar de cero</em> sea cercano a cero.
+          <strong>Regla de oro del Vibe Coding:</strong> Úsalo siempre que el costo de <em>tirar todo y empezar de cero</em> sea cercano a cero.
         </div>
         <aside class="notes">
-          [00:43 - 00:48] Evita demonizarlo: prototipar rápido es valioso. El error ocurre cuando alguien promueve ese prototipo descartable directo a producción.
+          [00:36 - 00:40] Deja claro que no estamos en contra de prototipar rápido; el error es promover prototipos de "vibes" directo a producción.
         </aside>
       </section>
 
       <!-- Slide 12: El Muro del 80% -->
-      <section data-module="Bloque 2 · El Muro del 80%" data-time="00:48 – 00:55">
+      <section data-module="Bloque 2 · El Muro del 80%" data-time="00:40 – 00:46">
         <div class="slide-header">
-          <h2>El Muro del 80%: Por qué colapsa en Producción</h2>
+          <h2>El Muro del 80%: Por qué se rompe en Producción</h2>
           <span class="meta-tag badge-red">Deuda Exponencial</span>
         </div>
         <div class="split-60-40">
@@ -504,20 +500,20 @@ export function applyDiscount(price: number, off: number): number {
           <div class="card card-accent-red">
             <h3>Los 4 síntomas del colapso</h3>
             <ul class="mt-sm">
-              <li><strong>Amnesia de contexto:</strong> el chat supera la ventana o cambia de sesión y el agente olvida decisiones previas.</li>
-              <li><strong>Deriva arquitectónica:</strong> tres formas distintas de validar auth, dos ORMs o lógica duplicada.</li>
-              <li><strong>Regresiones fantasma:</strong> arreglar un bug en pagos rompe silenciosamente el registro.</li>
-              <li><strong>Código huérfano:</strong> nadie entiende qué hace ni por qué existe, así que nadie se atreve a refactorizar.</li>
+              <li><strong>Amnesia de contexto:</strong> cambia la sesión o llena la ventana y el agente olvida decisiones previas.</li>
+              <li><strong>Deriva arquitectónica:</strong> tres formas distintas de validar datos o lógica duplicada.</li>
+              <li><strong>Regresiones fantasma:</strong> arreglar un bug en un comando rompe silenciosamente otro.</li>
+              <li><strong>Código huérfano:</strong> nadie entiende qué hace ni por qué existe, así que nadie se atreve a tocarlo.</li>
             </ul>
           </div>
         </div>
         <aside class="notes">
-          [00:48 - 00:55] Señala la gráfica: en las primeras 2 horas, el Vibe Coding gana visualmente, pero al cruzar el Muro del 80% cada parche degrada el sistema.
+          [00:40 - 00:46] Al principio el Vibe Coding parece magia, pero el último 20% (bordes, errores, persistencia, cambios futuros) se vuelve intratable sin contratos.
         </aside>
       </section>
 
       <!-- Slide 13: El Diagnóstico Real -->
-      <section data-module="Bloque 2 · Diagnóstico" data-time="00:55 – 01:00">
+      <section data-module="Bloque 2 · Diagnóstico" data-time="00:46 – 00:50">
         <div class="slide-header">
           <h2>El Diagnóstico Real: No es Culpa del Modelo</h2>
           <span class="meta-tag">Causa Raíz</span>
@@ -525,51 +521,51 @@ export function applyDiscount(price: number, off: number): number {
         <div class="grid-3">
           <div class="card card-accent-amber">
             <h3>Prompt ambiguo</h3>
-            <p class="text-sm">“Agrega cupones de descuento”</p>
+            <p class="text-sm">“Hazme un tracker de hábitos por consola”</p>
             <hr style="border-color: var(--border-subtle); width: 100%; margin: 10px 0;" />
-            <p class="text-xs"><strong>¿Qué omitiste?</strong> ¿Son acumulables? ¿Caducan en UTC? ¿Qué pasa si el total queda negativo? ¿Tienen límite por usuario?</p>
+            <p class="text-xs"><strong>¿Qué omitiste?</strong> ¿Acepta duplicados con mayúsculas? ¿Qué pasa si el JSON está corrupto? ¿Cómo se calcula la racha si hoy aún no completaste?</p>
           </div>
           <div class="card card-accent-red">
             <h3>El modelo adivina</h3>
-            <p class="text-sm">Completa cada hueco con la respuesta más probable de internet.</p>
+            <p class="text-sm">Completa cada hueco con la respuesta estadísticamente más probable.</p>
             <hr style="border-color: var(--border-subtle); width: 100%; margin: 10px 0;" />
-            <p class="text-xs">A veces acierta tu intención; otras veces inventa reglas silenciosas que nadie auditó.</p>
+            <p class="text-xs"><strong>Una suposición silenciosa es deuda técnica inmediata:</strong> nadie la pidió y nadie la probó.</p>
           </div>
           <div class="card card-accent-green">
             <h3>La solución real</h3>
             <p class="text-sm">Convertir intención implícita en contratos explícitos y verificables.</p>
             <hr style="border-color: var(--border-subtle); width: 100%; margin: 10px 0;" />
-            <p class="text-xs">Si las reglas viven fuera del chat y tienen pruebas ligadas, el modelo deja de adivinar y empieza a ejecutar con precisión.</p>
+            <p class="text-xs">Si las reglas viven fuera del chat y tienen pruebas ligadas, el modelo deja de adivinar y ejecuta con precisión.</p>
           </div>
         </div>
         <div class="callout mt-md">
-          <strong>Conclusión del Bloque 2:</strong> No necesitamos modelos mágicos para tener software confiable; necesitamos <strong>recuperar y adaptar la ingeniería dirigida por diseño</strong>.
+          <strong>Frase clave de SDD:</strong> Un hueco visible en la especificación es información útil; una suposición silenciosa en el código es deuda.
         </div>
         <aside class="notes">
-          [00:55 - 01:00] Cierra el Bloque 2: "Trash in, fast trash out". Da paso al Bloque 3 para revisar qué nos enseñaron las variantes de TDD.
+          [00:46 - 00:50] Cierra el Bloque 2 con esta distinción entre "hueco visible" vs "suposición silenciosa" y da paso al Bloque 3.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 3: TDD Y LAS VARIANTES *DD (20 min · Slides 14–19)
+           BLOQUE 3: VARIANTES *DD Y EL SDLC CLÁSICO (20 min · Slides 14–19)
            ================================================================= -->
 
       <!-- Slide 14: Divisor Bloque 3 -->
-      <section data-module="Bloque 3 · Variantes *DD" data-time="20 min">
+      <section data-module="Bloque 3 · Variantes *DD y SDLC" data-time="20 min">
         <div class="section-divider">
           <div class="section-number">03</div>
           <div class="section-rule"></div>
           <div class="section-kicker">Bloque 03 · 20 Minutos</div>
-          <h1>TDD y las Variantes *DD</h1>
-          <p>SDD no nace de la nada: es la síntesis práctica de 25 años de ingeniería guiada por pruebas, comportamiento, dominio y contratos.</p>
+          <h1>Variantes *DD y el SDLC Clásico</h1>
+          <p>SDD no reinventa la ingeniería: conecta 25 años de métodos *DD y las fases clásicas del ciclo de vida con agentes de IA.</p>
         </div>
         <aside class="notes">
-          [01:00 - 01:01] Introduce el bloque explicando exactamente qué aporta cada *DD al trabajo moderno con IA.
+          [00:50 - 00:51] En este bloque unimos las variantes de TDD con el ciclo de vida clásico del software (SDLC) para ver de dónde hereda SDD su estructura.
         </aside>
       </section>
 
       <!-- Slide 15: Las Dos Escuelas de TDD -->
-      <section data-module="Bloque 3 · Chicago vs Londres" data-time="01:01 – 01:06">
+      <section data-module="Bloque 3 · Chicago vs Londres" data-time="00:51 – 00:54">
         <div class="slide-header">
           <h2>Las Dos Escuelas de TDD</h2>
           <span class="meta-tag">Clásica vs Mockista</span>
@@ -578,9 +574,9 @@ export function applyDiscount(price: number, off: number): number {
           <div class="card card-accent-green">
             <h3>Escuela Clásica (Chicago / Detroit)</h3>
             <ul class="mt-sm">
-              <li><strong>Enfoque:</strong> Inside-out (desde el modelo/dominio hacia fuera).</li>
+              <li><strong>Enfoque:</strong> Inside-out (desde el núcleo/dominio hacia fuera).</li>
               <li><strong>Qué verifica:</strong> el <em>estado final</em> o valor devuelto usando colaboradores reales.</li>
-              <li><strong>Mocks:</strong> mínimos (solo fronteras externas: reloj, red, pasarela de pago).</li>
+              <li><strong>Mocks:</strong> mínimos (solo fronteras externas: reloj, red, disco).</li>
               <li><strong>Ventaja:</strong> refactorizar clases internas rara vez rompe los tests.</li>
             </ul>
           </div>
@@ -595,97 +591,56 @@ export function applyDiscount(price: number, off: number): number {
           </div>
         </div>
         <div class="callout mt-md">
-          <strong>Con agentes de IA:</strong> Los tests basados en <strong>comportamiento observable / estado</strong> (Chicago) sobreviven mucho mejor cuando el agente refactoriza la estructura interna.
+          <strong>Con agentes de IA:</strong> Los tests basados en <strong>comportamiento observable / estado</strong> (Chicago, inyectando fechas o dependencias simples) sobreviven mucho mejor cuando el agente refactoriza.
         </div>
         <aside class="notes">
-          [01:01 - 01:06] Explica la diferencia práctica entre ambas escuelas y el peligro de que la IA llene los tests de mocks acoplados a detalles internos.
+          [00:51 - 00:54] Explica ambas escuelas y por qué con agentes de IA conviene preferir pruebas de estado/comportamiento antes que lluvias de mocks.
         </aside>
       </section>
 
-      <!-- Slide 16: BDD -->
-      <section data-module="Bloque 3 · BDD" data-time="01:06 – 01:10">
+      <!-- Slide 16: BDD, ATDD, DDD y Contract-Driven -->
+      <section data-module="Bloque 3 · BDD, ATDD, DDD y Contratos" data-time="00:54 – 00:59">
         <div class="slide-header">
-          <h2>BDD — Behavior-Driven Development</h2>
-          <span class="meta-tag badge-green">Dan North · Lenguaje Compartido</span>
+          <h2>BDD, ATDD, DDD y Contract-Driven Development</h2>
+          <span class="meta-tag">Piezas del Ecosistema *DD</span>
         </div>
-        <div class="split-45-55">
+        <div class="grid-2">
           <div class="card card-accent-green">
-            <h3>¿Qué cambió frente a TDD?</h3>
-            <ul class="mt-sm">
-              <li>Cambió la palabra <em>“Test”</em> por <em>“Comportamiento”</em>.</li>
-              <li>Unió a <strong>Negocio, QA y Desarrollo</strong> alrededor de ejemplos concretos.</li>
-              <li>Introdujo la estructura universal <strong>Given / When / Then</strong> (Dado / Cuando / Entonces).</li>
-              <li><strong>Aporte a SDD:</strong> los criterios de aceptación de <code>spec.md</code> heredan directamente esta claridad.</li>
-            </ul>
-          </div>
-          <div class="code-window">
-            <div class="code-window-header">
-              <span class="code-filename">reservas.feature</span>
-              <span class="code-lang">Gherkin</span>
+            <h3>BDD (Dan North) — Comportamiento</h3>
+            <p class="text-sm">Cambia <em>“Test”</em> por <em>“Comportamiento”</em> con formato <code>Given / When / Then</code> legible por negocio, QA y devs.</p>
+            <div class="code-window mt-sm">
+              <div class="code-window-header">
+                <span class="code-filename">streak.feature</span>
+                <span class="code-lang">Gherkin</span>
+              </div>
+              <pre><code class="language-gherkin">Scenario: Hábito completado hoy (idempotencia)
+  Given un hábito "Estudiar" ya marcado hoy
+  When ejecuto `habits done Estudiar` de nuevo
+  Then informa que ya estaba hecho sin duplicar</code></pre>
             </div>
-            <pre><code class="language-gherkin">Feature: Reserva temporal de entradas
-  Como asistente de la conferencia
-  Quiero mantener mi cupo reservado por 10 minutos
-  Para completar el pago sin perder mi asiento
-
-  Scenario: Expiración automática de reserva impaga
-    Given un evento con 1 asiento disponible
-    And el usuario "Ana" inicia una reserva a las 10:00
-    When pasan 10 minutos sin confirmación de pago
-    Then la reserva cambia a estado "EXPIRED"
-    And el asiento vuelve a estar disponible para otros</code></pre>
+          </div>
+          <div class="grid-2" style="grid-template-columns: 1fr; gap: 12px;">
+            <div class="card card-accent-cyan" style="padding: 12px 15px;">
+              <h3>ATDD (Acceptance TDD)</h3>
+              <p class="text-xs">Define criterios binarios de aceptación <strong>antes de implementar</strong> junto a negocio/QA. Evita el <em>gold plating</em>.</p>
+            </div>
+            <div class="card card-accent-indigo" style="padding: 12px 15px;">
+              <h3>DDD (Domain-Driven Design)</h3>
+              <p class="text-xs"><strong>Lenguaje ubicuo</strong> y <strong>Bounded Contexts</strong>: impide que el agente llame de 3 maneras distintas al mismo concepto.</p>
+            </div>
+            <div class="card card-accent-amber" style="padding: 12px 15px;">
+              <h3>Contract-Driven (API / Schema-First)</h3>
+              <p class="text-xs">OpenAPI, JSON Schema o contratos CLI escritos antes del código: permite trabajo paralelo y cero sorpresas al integrar.</p>
+            </div>
           </div>
         </div>
         <aside class="notes">
-          [01:06 - 01:10] Destaca que Gherkin es un puente ideal entre humanos y LLMs por su estructura explícita de precondición, acción y resultado.
+          [00:54 - 00:59] Resume en una vista las cuatro variantes: BDD (ejemplos Given/When/Then), ATDD (criterios de hecho), DDD (vocabulario común) y Contract-Driven (contratos de entrada/salida).
         </aside>
       </section>
 
-      <!-- Slide 17: ATDD, DDD y Contract-Driven -->
-      <section data-module="Bloque 3 · ATDD, DDD y Contratos" data-time="01:10 – 01:14">
-        <div class="slide-header">
-          <h2>ATDD, DDD y Contract-Driven Development</h2>
-          <span class="meta-tag">Piezas Complementarias</span>
-        </div>
-        <div class="grid-3">
-          <div class="card card-accent-cyan">
-            <h3>ATDD</h3>
-            <div class="meta-tag badge-cyan mb-sm">Acceptance TDD</div>
-            <p class="text-sm">Define las pruebas de aceptación <strong>antes de programar</strong> junto al cliente/PO.</p>
-            <ul class="mt-sm">
-              <li>Garantiza criterios binarios de “Hecho”.</li>
-              <li>Evita construir funciones no pedidas (<em>gold plating</em>).</li>
-            </ul>
-          </div>
-          <div class="card card-accent-indigo">
-            <h3>DDD</h3>
-            <div class="meta-tag badge-indigo mb-sm">Domain-Driven Design</div>
-            <p class="text-sm"><strong>Lenguaje ubicuo</strong> y <strong>Bounded Contexts</strong> para modelar el negocio.</p>
-            <ul class="mt-sm">
-              <li>Impide que la IA llame <code>ticket</code>, <code>seat</code> y <code>pass</code> a lo mismo.</li>
-              <li>Separa claramente módulos sin acoplarlos.</li>
-            </ul>
-          </div>
-          <div class="card card-accent-amber">
-            <h3>Contract-Driven</h3>
-            <div class="meta-tag badge-amber mb-sm">API-First / Schema-First</div>
-            <p class="text-sm">OpenAPI, JSON Schema o Protobuf escritos <strong>antes del backend y frontend</strong>.</p>
-            <ul class="mt-sm">
-              <li>Frontend, backend y agentes trabajan en paralelo.</li>
-              <li>Cero sorpresas al integrar servicios.</li>
-            </ul>
-          </div>
-        </div>
-        <div class="callout mt-md">
-          <strong>Observación práctica:</strong> Cada variante atacaba un pedazo del problema: TDD la unidad, BDD/ATDD el comportamiento, DDD el significado y Contract-DD las interfaces.
-        </div>
-        <aside class="notes">
-          [01:10 - 01:14] Haz énfasis en DDD y el Lenguaje Ubicuo: si en tu documento llamas "Hold" a la reserva temporal y "Booking" a la confirmada, el LLM respetará esa distinción.
-        </aside>
-      </section>
-
-      <!-- Slide 18: Tabla Comparativa de Variantes -->
-      <section data-module="Bloque 3 · Comparativa" data-time="01:14 – 01:17">
+      <!-- Slide 17: Tabla Comparativa de Variantes *DD -->
+      <section data-module="Bloque 3 · Comparativa *DD" data-time="00:59 – 01:02">
         <div class="slide-header">
           <h2>Mapa Comparativo de las Metodologías *DD</h2>
           <span class="meta-tag">Resumen</span>
@@ -713,14 +668,14 @@ export function applyDiscount(price: number, off: number): number {
               <td>¿Cómo colaboran las capas?</td>
               <td>Tests con mocks / dobles</td>
               <td>Colaboración entre objetos</td>
-              <td>Aísla interfaces, pero frágil si el agente refactoriza</td>
+              <td>Aísla interfaces, frágil si el agente refactoriza</td>
             </tr>
             <tr>
               <td>BDD</td>
               <td>¿Qué comportamiento ve el usuario?</td>
               <td>Escenarios Given/When/Then</td>
               <td>Feature observable</td>
-              <td>Criterios de aceptación legibles por humano e IA</td>
+              <td>Criterios legibles por humano e IA</td>
             </tr>
             <tr>
               <td>ATDD</td>
@@ -732,26 +687,84 @@ export function applyDiscount(price: number, off: number): number {
             <tr>
               <td>Contract-DD</td>
               <td>¿Qué datos cruzan la frontera?</td>
-              <td>OpenAPI / Schema / Tipos</td>
-              <td>Fronteras de API / Eventos</td>
-              <td>Permite trabajo paralelo y validación estricta</td>
+              <td>OpenAPI / Schema / CLI</td>
+              <td>Fronteras de sistema</td>
+              <td>Validación estricta de entradas y salidas</td>
             </tr>
             <tr class="row-highlight">
               <td>SDD</td>
-              <td>¿Qué sistema construimos y por qué?</td>
+              <td>¿Qué construimos y con qué reglas?</td>
               <td>Constitution + Spec + Plan + Tasks</td>
               <td>Sistema completo + ciclo</td>
-              <td>Orquesta a todas las anteriores como sistema operativo</td>
+              <td>Orquesta a todas las anteriores paso a paso</td>
             </tr>
           </tbody>
         </table>
         <aside class="notes">
-          [01:14 - 01:17] Destaca la evolución en la columna "Alcance" y cierra señalando la fila inferior resaltada: SDD orquesta a todas las anteriores.
+          [00:59 - 01:02] Destaca la fila inferior: SDD no reemplaza a TDD ni a BDD/DDD, las integra como sistema operativo para trabajar con agentes.
+        </aside>
+      </section>
+
+      <!-- Slide 18: El Puente SDLC Clásico -> SDD Moderno -->
+      <section data-module="Bloque 3 · Puente SDLC → SDD" data-time="01:02 – 01:06">
+        <div class="slide-header">
+          <h2>El Puente: Del SDLC Clásico al SDD Moderno</h2>
+          <span class="meta-tag">mouredev/hello-sdd</span>
+        </div>
+        <p class="slide-subtitle">Las 7 fases del Ciclo de Vida del Desarrollo de Software siguen vivas: SDD les da artefactos ejecutables por humanos e IA.</p>
+        <table class="comparison-table table-compact">
+          <thead>
+            <tr>
+              <th>Fase del SDLC Clásico</th>
+              <th>Pregunta que responde</th>
+              <th>Equivalente en SDD Moderno</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1. Planificación</td>
+              <td>¿Qué estándares, límites y principios rigen el proyecto?</td>
+              <td><code>constitution.md</code> + <code>AGENTS.md</code></td>
+            </tr>
+            <tr>
+              <td>2. Análisis (Requisitos)</td>
+              <td>¿Qué debe hacer exactamente el sistema y qué queda fuera?</td>
+              <td><code>spec.md</code> (EARS) + Clarificación QA</td>
+            </tr>
+            <tr>
+              <td>3. Diseño</td>
+              <td>¿Cómo lo vamos a construir y qué alternativa descartamos?</td>
+              <td><code>plan.md</code> (arquitectura, datos, contratos)</td>
+            </tr>
+            <tr>
+              <td>4. Desglose de Trabajo</td>
+              <td>¿En qué pasos pequeños y verificables lo dividimos?</td>
+              <td><code>tasks.md</code> (tareas &lt;30 min con <em>Hecho cuando</em>)</td>
+            </tr>
+            <tr>
+              <td>5. Implementación</td>
+              <td>Construir cada pieza sin salirse del contrato</td>
+              <td>Implementación tarea a tarea (IA + TDD + revisión)</td>
+            </tr>
+            <tr>
+              <td>6. Testing / QA</td>
+              <td>¿Hace exactamente lo que dijimos que haría?</td>
+              <td>Tests en verde + Validación <strong>RF por RF</strong> contra spec</td>
+            </tr>
+            <tr>
+              <td>7. Mantenimiento / Evolución</td>
+              <td>¿Cómo cambia sin degradar ni mentir sobre lo construido?</td>
+              <td>Cambios iniciados en <code>spec.md</code> (nunca solo en código)</td>
+            </tr>
+          </tbody>
+        </table>
+        <aside class="notes">
+          [01:02 - 01:06] Esta correspondencia directa del SDLC clásico al SDD es clave para audiencias con experiencia: les demuestra que SDD no es una moda pasajera, es la formalización del SDLC para la era agéntica.
         </aside>
       </section>
 
       <!-- Slide 19: Convergencia hacia SDD -->
-      <section data-module="Bloque 3 · Convergencia" data-time="01:17 – 01:20">
+      <section data-module="Bloque 3 · Convergencia" data-time="01:06 – 01:10">
         <div class="slide-header">
           <h2>La Convergencia hacia Spec-Driven Development</h2>
           <span class="meta-tag">Síntesis</span>
@@ -769,31 +782,32 @@ export function applyDiscount(price: number, off: number): number {
             <text x="163" y="77" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Verificación RED → GREEN → REFACTOR</text>
 
             <rect x="28" y="114" width="270" height="72" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="163" y="143" text-anchor="middle" fill="#1e3a8a" font-family="Inter, sans-serif" font-size="15" font-weight="700">BDD / ATDD</text>
-            <text x="163" y="165" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Comportamiento y criterios Given/When/Then</text>
+            <text x="163" y="143" text-anchor="middle" fill="#1e3a8a" font-family="Inter, sans-serif" font-size="15" font-weight="700">BDD / ATDD / EARS</text>
+            <text x="163" y="165" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Comportamiento y requisitos sin ambigüedad</text>
 
             <rect x="28" y="202" width="270" height="72" rx="6" fill="#eef2ff" stroke="#3730a3" stroke-width="1.8"/>
-            <text x="163" y="231" text-anchor="middle" fill="#3730a3" font-family="Inter, sans-serif" font-size="15" font-weight="700">DDD</text>
-            <text x="163" y="253" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Lenguaje ubicuo y límites de dominio</text>
+            <text x="163" y="231" text-anchor="middle" fill="#3730a3" font-family="Inter, sans-serif" font-size="15" font-weight="700">DDD + SDLC</text>
+            <text x="163" y="253" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Lenguaje ubicuo, límites y fases claras</text>
 
             <rect x="28" y="290" width="270" height="72" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
             <text x="163" y="319" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="15" font-weight="700">Contract-Driven</text>
-            <text x="163" y="341" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Interfaces, esquemas y errores explícitos</text>
+            <text x="163" y="341" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Interfaces, esquemas y salidas explícitas</text>
 
             <path d="M 298 62 C 380 62, 390 175, 455 185" fill="none" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-conv)"/>
             <path d="M 298 150 C 370 150, 390 185, 455 190" fill="none" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-conv)"/>
             <path d="M 298 238 C 370 238, 390 202, 455 198" fill="none" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-conv)"/>
             <path d="M 298 326 C 380 326, 390 212, 455 205" fill="none" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-conv)"/>
 
-            <rect x="462" y="102" width="230" height="186" rx="8" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
-            <text x="577" y="148" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="24" font-weight="800">SDD</text>
-            <text x="577" y="174" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Spec-Driven Development</text>
-            <line x1="490" y1="192" x2="664" y2="192" stroke="#e4e1d8" stroke-width="1"/>
-            <text x="577" y="218" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">constitution.md</text>
-            <text x="577" y="238" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">spec.md + /clarify</text>
-            <text x="577" y="258" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">plan.md + tasks.md</text>
+            <rect x="462" y="96" width="236" height="198" rx="8" fill="#ffffff" stroke="#1e3a8a" stroke-width="2.5"/>
+            <text x="580" y="138" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="24" font-weight="800">SDD</text>
+            <text x="580" y="162" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="600">Spec-Driven Development</text>
+            <line x1="490" y1="180" x2="670" y2="180" stroke="#e4e1d8" stroke-width="1"/>
+            <text x="580" y="204" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">constitution.md + AGENTS.md</text>
+            <text x="580" y="226" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">spec.md (EARS) + Clarify QA</text>
+            <text x="580" y="248" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="12">plan.md + tasks.md</text>
+            <text x="580" y="270" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="12">Validación RF por RF</text>
 
-            <line x1="692" y1="195" x2="740" y2="195" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr-conv)"/>
+            <line x1="698" y1="195" x2="740" y2="195" stroke="#1e3a8a" stroke-width="2" marker-end="url(#arr-conv)"/>
             <rect x="748" y="122" width="204" height="146" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
             <text x="850" y="164" text-anchor="middle" fill="#047857" font-family="Inter, sans-serif" font-size="16" font-weight="700">Humanos + Agentes</text>
             <text x="850" y="192" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="12">Código predecible,</text>
@@ -802,7 +816,7 @@ export function applyDiscount(price: number, off: number): number {
           </svg>
         </div>
         <aside class="notes">
-          [01:17 - 01:20] Cierra el Bloque 3 y anuncia la pausa de 10 minutos antes de entrar a SDD en detalle.
+          [01:06 - 01:10] Cierra el Bloque 3 y anuncia el descanso de 10 minutos.
         </aside>
       </section>
 
@@ -813,7 +827,7 @@ export function applyDiscount(price: number, off: number): number {
       <!-- Slide 20: Pausa 10 minutos -->
       <section data-module="Descanso" data-time="10 min">
         <div class="section-divider" style="min-height: 520px; gap: 18px;">
-          <div class="section-kicker" style="color: var(--amber);">Pausa · Mitad de Conferencia</div>
+          <div class="section-kicker" style="color: var(--amber);">Pausa · Mitad de Sesión</div>
           <h1 style="font-size: 2.1em;">Descanso de 10 Minutos</h1>
           <div class="timer-widget" data-minutes="10">
             <div class="timer-display">10:00</div>
@@ -824,352 +838,519 @@ export function applyDiscount(price: number, off: number): number {
           </div>
           <div class="card card-accent-amber" style="max-width: 780px;">
             <h3>Pregunta para el café:</h3>
-            <p class="mb-sm">¿Cuál fue el último bug que un asistente de IA te introdujo por un requisito que diste por obvio y nunca escribiste?</p>
+            <p class="mb-sm">¿Cuál fue la última suposición silenciosa que un agente de IA metió en tu código porque nadie la escribió en una spec?</p>
           </div>
         </div>
         <aside class="notes">
-          [01:20 - 01:30] Pulsa "Iniciar" en el temporizador. Al volver, recoge 1 o 2 anécdotas breves antes del Bloque 4.
+          [01:10 - 01:20] Pulsa "Iniciar" en el temporizador. Al volver, recoge 1 o 2 respuestas breves antes de arrancar el Bloque 4.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 4: SPEC-DRIVEN DEVELOPMENT Y ARTEFACTOS (35 min · Slides 21–29)
+           BLOQUE 4: SDD — TAXONOMÍA, EARS Y ARTEFACTOS (45 min · Slides 21–32)
            ================================================================= -->
 
       <!-- Slide 21: Divisor Bloque 4 -->
-      <section data-module="Bloque 4 · SDD y Artefactos" data-time="35 min">
+      <section data-module="Bloque 4 · SDD, EARS y Artefactos" data-time="45 min">
         <div class="section-divider">
           <div class="section-number">04</div>
           <div class="section-rule"></div>
-          <div class="section-kicker">Bloque 04 · 35 Minutos</div>
-          <h1>Spec-Driven Development y sus Artefactos</h1>
-          <p>“La especificación es la fuente de verdad; el código es su compilación verificable.”</p>
+          <div class="section-kicker">Bloque 04 · 45 Minutos</div>
+          <h1>SDD: Taxonomía, EARS y Artefactos</h1>
+          <p>De la idea ambigua al contrato verificable: tipos de SDD, notación EARS, <code>constitution</code>, <code>AGENTS.md</code>, <code>spec</code>, <code>plan</code> y <code>tasks</code>.</p>
         </div>
         <aside class="notes">
-          [01:30 - 01:31] Inicio de la segunda mitad: anatomía completa de SDD y de sus artefactos.
+          [01:20 - 01:21] Bloque central de la sesión (45 min). Aquí cubrimos todo el sistema operativo de SDD incluyendo la taxonomía estándar y la notación EARS.
         </aside>
       </section>
 
-      <!-- Slide 22: Qué es SDD y Ecosistema Actual -->
-      <section data-module="Bloque 4 · Principios y Ecosistema" data-time="01:31 – 01:36">
+      <!-- Slide 22: Qué es SDD y Qué NO es SDD -->
+      <section data-module="Bloque 4 · Qué es y Qué NO es SDD" data-time="01:21 – 01:25">
         <div class="slide-header">
-          <h2>¿Qué es SDD y cómo se ve en la industria hoy?</h2>
-          <span class="meta-tag">Principios + Herramientas</span>
+          <h2>¿Qué es SDD y Qué NO es SDD?</h2>
+          <span class="meta-tag">Claridad Conceptual</span>
         </div>
         <div class="grid-2">
-          <div class="card card-accent-cyan">
-            <h3>4 Pilares de SDD</h3>
+          <div class="card card-soft-green card-accent-green">
+            <h3>Lo que SÍ es SDD</h3>
             <ul class="mt-sm">
-              <li><strong>Spec-First:</strong> primero se define el comportamiento y los bordes; después se diseña y se programa.</li>
-              <li><strong>Memoria en archivos, no en el chat:</strong> el contexto vive versionado en Git (<code>.md</code>), sobreviviente a sesiones nuevas.</li>
-              <li><strong>Separación Qué vs Cómo:</strong> reglas de negocio en <code>spec.md</code>, arquitectura en <code>plan.md</code>.</li>
-              <li><strong>Verificación objetiva:</strong> cada tarea se cierra con pruebas observables ligadas a un requisito.</li>
+              <li><strong>Un contrato acordado antes de codear:</strong> si algo no está en la spec, no se implementa.</li>
+              <li><strong>Memoria persistente en Git:</strong> decisiones e invariantes viven en Markdown, no en un chat efímero.</li>
+              <li><strong>Separación estricta Qué vs Cómo:</strong> reglas en <code>spec.md</code>, diseño técnico en <code>plan.md</code>.</li>
+              <li><strong>Ecosistema abierto:</strong> aplicable con GitHub Spec Kit, Kiro, OpenSpec o Markdown + <code>AGENTS.md</code>.</li>
             </ul>
           </div>
-          <div class="card card-accent-indigo">
-            <h3>Ecosistema Actual</h3>
+          <div class="card card-soft-red card-accent-red">
+            <h3>Lo que NO es SDD</h3>
             <ul class="mt-sm">
-              <li><strong>GitHub Spec Kit:</strong> flujo abierto con <code>constitution</code> → <code>specify</code> → <code>clarify</code> → <code>plan</code> → <code>tasks</code> → <code>implement</code>.</li>
-              <li><strong>Kiro (AWS):</strong> IDE agéntico nativo centrado en Requirements, Design y Tasks.</li>
-              <li><strong>OpenSpec / BMAD / Flujos CLI:</strong> plantillas ligeras en Markdown para Cursor, Claude Code, Codex o Gemini.</li>
+              <li><strong>NO es un prompt muy largo:</strong> un mega-prompt en el chat muere al cambiar de conversación.</li>
+              <li><strong>NO es burocracia ni Waterfall:</strong> se trabaja por incrementos cortos y revisables.</li>
+              <li><strong>NO es escribir código sin leerlo:</strong> revisas spec, plan, tareas y resultados de tests.</li>
+              <li><strong>NO sustituye a los tests:</strong> la spec define qué verificar; TDD demuestra que se cumple.</li>
             </ul>
-            <div class="callout mt-sm">
-              La herramienta concreta cambia cada 6 meses; <strong>el método y los artefactos permanecen</strong>.
-            </div>
           </div>
         </div>
+        <div class="callout mt-md">
+          <strong>Principio rector:</strong> La especificación manda; las herramientas de IA (Claude Code, Codex, Cursor, Gemini CLI) ejecutan dentro de ese marco.
+        </div>
         <aside class="notes">
-          [01:31 - 01:36] Aclara que SDD es agnóstico de herramienta: puedes aplicarlo con Markdown simple en cualquier IDE o agente CLI.
+          [01:21 - 01:25] Muy útil empezar por "Qué NO es SDD" para quitar prejuicios de quienes temen burocracia pesada o creen que SDD es solo "prompts largos".
         </aside>
       </section>
 
-      <!-- Slide 23: El Pipeline SDD Completo -->
-      <section data-module="Bloque 4 · Pipeline SDD" data-time="01:36 – 01:41">
+      <!-- Slide 23: Los 3 Tipos de SDD -->
+      <section data-module="Bloque 4 · Los 3 Tipos de SDD" data-time="01:25 – 01:30">
         <div class="slide-header">
-          <h2>El Pipeline SDD Completo</h2>
-          <span class="meta-tag">Flujo de 6 Etapas</span>
+          <h2>Los 3 Tipos de SDD (Taxonomía Estándar)</h2>
+          <span class="meta-tag">Grado de Compromiso</span>
         </div>
         <div class="svg-box">
-          <svg viewBox="0 0 980 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pipeline SDD de 6 etapas">
+          <svg viewBox="0 0 980 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Los 3 tipos de SDD">
+            <defs>
+              <marker id="arr-tax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+              </marker>
+            </defs>
+
+            <!-- Level 1: Spec-First -->
+            <rect x="24" y="34" width="286" height="200" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+            <text x="167" y="64" text-anchor="middle" fill="#64748b" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">NIVEL BAJO</text>
+            <text x="167" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="19" font-weight="800">1. Spec-First</text>
+            <line x1="54" y1="112" x2="280" y2="112" stroke="#e4e1d8" stroke-width="1"/>
+            <text x="167" y="138" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">La spec arranca el desarrollo,</text>
+            <text x="167" y="156" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">pero luego puede quedar obsoleta.</text>
+            <rect x="58" y="182" width="218" height="32" rx="4" fill="#f3f1ec"/>
+            <text x="167" y="203" text-anchor="middle" fill="#111827" font-family="JetBrains Mono, monospace" font-size="11">Fuente de verdad: El código</text>
+
+            <line x1="310" y1="134" x2="340" y2="134" stroke="#475569" stroke-width="2" marker-end="url(#arr-tax)"/>
+
+            <!-- Level 2: Spec-Anchored -->
+            <rect x="346" y="22" width="288" height="224" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.5"/>
+            <text x="490" y="54" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">NIVEL MEDIO · RECOMENDADO</text>
+            <text x="490" y="86" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="20" font-weight="800">2. Spec-Anchored</text>
+            <line x1="376" y1="104" x2="604" y2="104" stroke="#bfdbfe" stroke-width="1"/>
+            <text x="490" y="132" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="12.5">La spec acompaña al código siempre</text>
+            <text x="490" y="150" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="12.5">y se mantiene sincronizada en cada cambio.</text>
+            <rect x="374" y="186" width="232" height="34" rx="4" fill="#ffffff" stroke="#bfdbfe"/>
+            <text x="490" y="208" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">Fuente de verdad: Código + Specs</text>
+
+            <line x1="634" y1="134" x2="664" y2="134" stroke="#475569" stroke-width="2" marker-end="url(#arr-tax)"/>
+
+            <!-- Level 3: Spec-as-Source -->
+            <rect x="670" y="34" width="286" height="200" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+            <text x="813" y="64" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="11.5" font-weight="700">NIVEL ALTO</text>
+            <text x="813" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="19" font-weight="800">3. Spec-as-Source</text>
+            <line x1="700" y1="112" x2="926" y2="112" stroke="#a7f3d0" stroke-width="1"/>
+            <text x="813" y="138" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">La spec ES el programa; nunca editas</text>
+            <text x="813" y="156" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">código a mano, se regenera todo.</text>
+            <rect x="704" y="182" width="218" height="32" rx="4" fill="#ffffff" stroke="#a7f3d0"/>
+            <text x="813" y="203" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="11">Fuente de verdad: La spec</text>
+
+            <text x="490" y="268" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12">Hoy en producción, el estándar pragmático y sostenible para equipos reales es Spec-Anchored.</text>
+          </svg>
+        </div>
+        <aside class="notes">
+          [01:25 - 01:30] Esta taxonomía (Spec-First, Spec-Anchored, Spec-as-Source) aporta enorme claridad. Recalca que hoy el punto dulce realista es Spec-Anchored: mantener specs sincronizadas con el código sin caer en regeneraciones ciegas.
+        </aside>
+      </section>
+
+      <!-- Slide 24: El Flujo SDD Completo (7 pasos) -->
+      <section data-module="Bloque 4 · Flujo SDD Completo" data-time="01:30 – 01:34">
+        <div class="slide-header">
+          <h2>El Flujo SDD Completo (0 a 6 + Evolución)</h2>
+          <span class="meta-tag">mouredev/hello-sdd</span>
+        </div>
+        <div class="svg-box">
+          <svg viewBox="0 0 980 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flujo SDD de 7 pasos">
             <defs>
               <marker id="arr-pipe" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
                 <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
               </marker>
             </defs>
 
-            <rect x="16" y="42" width="138" height="106" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="85" y="68" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">1. LEYES</text>
-            <text x="85" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">constitution.md</text>
-            <text x="85" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Principios del repo</text>
+            <rect x="10" y="38" width="124" height="108" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
+            <text x="72" y="64" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">0. CONSTITUCIÓN</text>
+            <text x="72" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13" font-weight="700">constitution.md</text>
+            <text x="72" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">+ AGENTS.md</text>
+            <text x="72" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">(1 vez/proyecto)</text>
 
-            <line x1="154" y1="95" x2="174" y2="95" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-pipe)"/>
+            <line x1="134" y1="92" x2="148" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
 
-            <rect x="178" y="42" width="138" height="106" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="247" y="68" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">2. QUÉ / PORQUÉ</text>
-            <text x="247" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">spec.md</text>
-            <text x="247" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Requisitos y bordes</text>
+            <rect x="150" y="38" width="124" height="108" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
+            <text x="212" y="64" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">1. SPEC</text>
+            <text x="212" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="700">spec.md</text>
+            <text x="212" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">QUÉ y PORQUÉ</text>
+            <text x="212" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">Notación EARS</text>
 
-            <line x1="316" y1="95" x2="336" y2="95" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-pipe)"/>
+            <line x1="274" y1="92" x2="288" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
 
-            <rect x="340" y="42" width="138" height="106" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
-            <text x="409" y="68" text-anchor="middle" fill="#b45309" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">3. AMBIGÜEDAD</text>
-            <text x="409" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">/clarify</text>
-            <text x="409" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Preguntas y cierres</text>
+            <rect x="290" y="38" width="124" height="108" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
+            <text x="352" y="64" text-anchor="middle" fill="#b45309" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">2. CLARIFICAR</text>
+            <text x="352" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">Modo QA</text>
+            <text x="352" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">Detectar huecos</text>
+            <text x="352" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">Sin asumir</text>
 
-            <line x1="478" y1="95" x2="498" y2="95" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-pipe)"/>
+            <line x1="414" y1="92" x2="428" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
 
-            <rect x="502" y="42" width="138" height="106" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="571" y="68" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">4. CÓMO TÉCNICO</text>
-            <text x="571" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">plan.md</text>
-            <text x="571" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Diseño y contratos</text>
+            <rect x="430" y="38" width="124" height="108" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
+            <text x="492" y="64" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">3. PLAN</text>
+            <text x="492" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="700">plan.md</text>
+            <text x="492" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">CÓMO técnico</text>
+            <text x="492" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">Trade-offs + Datos</text>
 
-            <line x1="640" y1="95" x2="660" y2="95" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-pipe)"/>
+            <line x1="554" y1="92" x2="568" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
 
-            <rect x="664" y="42" width="138" height="106" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="733" y="68" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">5. EJECUCIÓN</text>
-            <text x="733" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">tasks.md</text>
-            <text x="733" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Pasos atómicos</text>
+            <rect x="570" y="38" width="124" height="108" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
+            <text x="632" y="64" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">4. TAREAS</text>
+            <text x="632" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14" font-weight="700">tasks.md</text>
+            <text x="632" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">Pasos &lt;30 min</text>
+            <text x="632" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">Hecho cuando:</text>
 
-            <line x1="802" y1="95" x2="822" y2="95" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-pipe)"/>
+            <line x1="694" y1="92" x2="708" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
 
-            <rect x="826" y="42" width="138" height="106" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="2.2"/>
-            <text x="895" y="68" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700">6. VERIFICAR</text>
-            <text x="895" y="94" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="14.5" font-weight="700">TDD + Code</text>
-            <text x="895" y="122" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">RED → GREEN → PR</text>
+            <rect x="710" y="38" width="124" height="108" rx="6" fill="#ffffff" stroke="#047857" stroke-width="1.8"/>
+            <text x="772" y="64" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">5. EJECUTAR</text>
+            <text x="772" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">TDD + Code</text>
+            <text x="772" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">Tarea a tarea</text>
+            <text x="772" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">Tests en verde</text>
 
-            <path d="M 895 148 L 895 214 L 247 214 L 247 154" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr-pipe)"/>
-            <text x="571" y="236" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">¿Cambió un requisito? Actualiza spec.md → plan.md → tasks.md antes de tocar código</text>
+            <line x1="834" y1="92" x2="848" y2="92" stroke="#1e3a8a" stroke-width="1.6" marker-end="url(#arr-pipe)"/>
+
+            <rect x="850" y="38" width="120" height="108" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="2.2"/>
+            <text x="910" y="64" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="10.5" font-weight="700">6. VALIDAR</text>
+            <text x="910" y="90" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">RF por RF</text>
+            <text x="910" y="116" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">Criterios vs</text>
+            <text x="910" y="132" text-anchor="middle" fill="#64748b" font-family="Inter, sans-serif" font-size="10">código real</text>
+
+            <path d="M 910 146 L 910 212 L 212 212 L 212 152" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr-pipe)"/>
+            <text x="561" y="236" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="12.5">¿Cambios o mejoras? SÍ → Volver a la fuente (spec.md) antes de tocar código · NO → Feature completada</text>
           </svg>
         </div>
         <div class="grid-3 mt-md">
           <div class="card card-accent-indigo" style="padding: 12px 14px;">
-            <h4>Nivel Proyecto</h4>
-            <p class="text-xs"><code>constitution.md</code> se escribe una vez y gobierna todas las features.</p>
+            <h4>Definición y Alcance</h4>
+            <p class="text-xs">Paso 0 (<code>constitution.md</code>) define los principios invariables del repositorio.</p>
           </div>
           <div class="card card-accent-cyan" style="padding: 12px 14px;">
-            <h4>Nivel Feature</h4>
-            <p class="text-xs">Cada funcionalidad vive en su carpeta <code>specs/001-nombre/</code> con su spec, plan y tasks.</p>
+            <h4>Diseño y Planificación</h4>
+            <p class="text-xs">Pasos 1–3 convierten una necesidad vaga en un plan técnico con decisiones cerradas.</p>
           </div>
           <div class="card card-accent-green" style="padding: 12px 14px;">
-            <h4>Compuerta Humana</h4>
-            <p class="text-xs">El humano revisa y aprueba cada artefacto ligero antes de lanzar generación masiva.</p>
+            <h4>Construcción y Control</h4>
+            <p class="text-xs">Pasos 4–6 ejecutan pasos pequeños con tests en verde y auditoría RF por RF.</p>
           </div>
         </div>
         <aside class="notes">
-          [01:36 - 01:41] Este diagrama es el mapa mental central. Explica la diferencia entre `constitution.md` (transversal) y `spec`/`plan`/`tasks` (por feature).
+          [01:30 - 01:34] Recorre los pasos 0 al 6 inspirados en la pizarra de hello-sdd: Definición (0), Diseño/Planificación (1-3), Construcción/Control (4-6) y retorno a la fuente si cambia algo.
         </aside>
       </section>
 
-      <!-- Slide 24: Artefacto 1 — constitution.md -->
-      <section data-module="Bloque 4 · constitution.md" data-time="01:41 – 01:46">
+      <!-- Slide 25: Artefacto 1 — docs/constitution.md -->
+      <section data-module="Bloque 4 · constitution.md" data-time="01:34 – 01:38">
         <div class="slide-header">
-          <h2>Artefacto 1: <code>constitution.md</code> (Las Leyes del Repo)</h2>
-          <span class="meta-tag">Invariantes Globales</span>
+          <h2>Artefacto 1: <code>docs/constitution.md</code> (Principios Innegociables)</h2>
+          <span class="meta-tag">Invariantes del Proyecto</span>
         </div>
         <div class="split-45-55">
           <div class="card card-accent-indigo">
-            <h3>¿Qué contiene y cuándo cambia?</h3>
+            <h3>Las leyes que nadie rompe</h3>
             <ul class="mt-sm">
-              <li><strong>Propósito:</strong> fijar los principios no negociables que todo agente y humano debe obedecer.</li>
-              <li><strong>Incluye:</strong> stack aprobado, arquitectura, reglas de seguridad, política de testing, formato de errores, límites de dependencias.</li>
-              <li><strong>Frecuencia:</strong> estable; cambia solo por decisión arquitectónica del equipo.</li>
-              <li><strong>Diferencia con <code>AGENTS.md</code>:</strong> <code>AGENTS.md</code> da comandos/rutinas; la constitución fija <em>principios de ingeniería</em>.</li>
+              <li><strong>Qué es:</strong> principios cortos, claros y verificables que toda spec, plan y tarea debe obedecer.</li>
+              <li><strong>Extensión ideal:</strong> máximo 6 a 10 principios (~15–30 líneas). Si es larga, se ignora.</li>
+              <li><strong>Qué gobierna:</strong> simplicidad/dependencias, separación de capas, política de tests, persistencia, idioma y seguridad.</li>
+              <li><strong>Frecuencia:</strong> se aprueba al inicio y rara vez cambia.</li>
             </ul>
           </div>
           <div class="code-window">
             <div class="code-window-header">
-              <span class="code-filename">.specify/memory/constitution.md</span>
+              <span class="code-filename">docs/constitution.md</span>
               <span class="code-lang">Markdown</span>
             </div>
             <pre><code class="language-markdown"># Constitución del Proyecto
-## I. Integridad de Datos y Dominio
-- Operaciones financieras o de inventario DEBEN correr en transacción ACID.
-- Todas las fechas y expiraciones se persisten y comparan en UTC.
+Principios innegociables. Toda spec, plan y tarea debe cumplirlos.
 
-## II. Calidad y Pruebas (No Negociable)
-- Ninguna regla de negocio entra sin prueba RED observada → GREEN.
-- Prohibido silenciar errores con catch vacíos o `any` en TypeScript.
-
-## III. Arquitectura y Dependencias
-- API REST responde errores en formato RFC 7807 (Problem Details).
-- No instalar paquetes npm nuevos sin justificación en `plan.md`.</code></pre>
+1. **Simplicidad primero**: Python 3.12+ y solo biblioteca estándar en la app.
+2. **La spec manda**: ningún comportamiento entra si no está en la spec activa.
+   Si falta una decisión, se detiene el trabajo y se pregunta.
+3. **Lógica separada de interfaz**: el núcleo (core) no imprime ni lee consola.
+4. **Tests como puerta**: cada tarea termina con sus tests en verde.
+5. **Datos transparentes**: persistencia en JSON local legible, sin red.
+6. **Idioma**: código en inglés; mensajes al usuario y docs en español.</code></pre>
           </div>
         </div>
         <aside class="notes">
-          [01:41 - 01:46] Los artículos numerados (I, II, III...) permiten auditar cualquier plan contra la constitución. Mantén el archivo corto (30-60 líneas).
+          [01:34 - 01:38] Muestra el principio #2 ("La spec manda: si falta una decisión, se detiene y pregunta"): es la vacuna directa contra las alucinaciones complacientes de los LLMs.
         </aside>
       </section>
 
-      <!-- Slide 25: Artefacto 2 — spec.md -->
-      <section data-module="Bloque 4 · spec.md" data-time="01:46 – 01:51">
+      <!-- Slide 26: AGENTS.md y CLAUDE.md -->
+      <section data-module="Bloque 4 · AGENTS.md" data-time="01:38 – 01:42">
+        <div class="slide-header">
+          <h2>Manual Operativo del Agente: <code>AGENTS.md</code> (y <code>CLAUDE.md</code>)</h2>
+          <span class="meta-tag">Contexto Vivo</span>
+        </div>
+        <div class="split-45-55">
+          <div class="card card-accent-cyan">
+            <h3><code>constitution.md</code> vs <code>AGENTS.md</code></h3>
+            <ul class="mt-sm">
+              <li><strong><code>constitution.md</code>:</strong> el <em>porqué</em> y las leyes de arquitectura/producto para humanos e IA.</li>
+              <li><strong><code>AGENTS.md</code>:</strong> el manual operativo diario del agente en el repo.</li>
+              <li><strong>Tip práctico:</strong> si usas múltiples herramientas, pon la verdad en <code>AGENTS.md</code> y deja <code>CLAUDE.md</code> como un simple puntero <code>@AGENTS.md</code>.</li>
+              <li><strong>Obligatorio al final:</strong> incluye qué comando debe correr el agente antes de responder.</li>
+            </ul>
+          </div>
+          <div class="code-window">
+            <div class="code-window-header">
+              <span class="code-filename">AGENTS.md</span>
+              <span class="code-lang">Markdown</span>
+            </div>
+            <pre><code class="language-markdown"># AGENTS.md — &lt;proyecto&gt;
+## Proyecto
+CLI en Python para registrar hábitos. Núcleo puro (`core.py`) + CLI (`cli.py`).
+
+## Comandos
+- Ejecutar: `python -m habits &lt;comando&gt;`
+- Tests: `pytest -q`
+
+## Reglas
+- Lee `docs/constitution.md` y la spec activa en `specs/` antes de tocar código.
+- No añadas dependencias ni cambies el formato JSON sin actualizar antes la spec.
+- No modifiques archivos dentro de `specs/` salvo petición explícita.
+
+## Al terminar cualquier tarea
+- Ejecuta `pytest -q` y confirma en tu respuesta que todo pasa.</code></pre>
+          </div>
+        </div>
+        <aside class="notes">
+          [01:38 - 01:42] Esta separación práctica de `mouredev/hello-sdd` es oro puro: evita duplicar instrucciones entre Claude Code, Codex, OpenCode o Cursor usando `AGENTS.md` como estándar común.
+        </aside>
+      </section>
+
+      <!-- Slide 27: Artefacto 2 — spec.md -->
+      <section data-module="Bloque 4 · spec.md" data-time="01:42 – 01:46">
         <div class="slide-header">
           <h2>Artefacto 2: <code>spec.md</code> (El Qué y el Porqué)</h2>
-          <span class="meta-tag">Cero Implementación</span>
+          <span class="meta-tag">Contrato Acordado</span>
         </div>
         <div class="grid-2">
           <div class="card card-accent-cyan">
-            <h3>Anatomía de un buen <code>spec.md</code></h3>
+            <h3>Anatomía completa de <code>spec.md</code></h3>
             <ul class="mt-sm">
-              <li><strong>Contexto y Objetivo:</strong> qué problema del usuario resolvemos.</li>
-              <li><strong>Requisitos Funcionales (<code>FR-01..N</code>):</strong> reglas numeradas, testables, sin nombrar bases de datos ni frameworks.</li>
-              <li><strong>No Funcionales (<code>NFR</code>):</strong> latencia, concurrencia, auditoría, límites.</li>
-              <li><strong>Casos Borde explícitos:</strong> qué ocurre en límite 0, duplicados, timeout.</li>
-              <li><strong>Criterios de Aceptación:</strong> escenarios <em>Given / When / Then</em>.</li>
+              <li><strong>Contexto, usuarios e historias (<code>H1..Hn</code>):</strong> problema real que resolvemos.</li>
+              <li><strong>Requisitos Funcionales (<code>RF-1..N</code>):</strong> criterios en notación <strong>EARS</strong>, <em>una frase por requisito</em>.</li>
+              <li><strong>Casos límite y Reglas transversales:</strong> errores, duplicados, persistencia.</li>
+              <li><strong>Fuera de alcance (obligatoria):</strong> evita que la funcionalidad crezca sola.</li>
+              <li><strong>Huecos visibles:</strong> usar <code>[NECESITA ACLARACIÓN: pregunta]</code>, nunca inventar.</li>
             </ul>
           </div>
           <div class="card card-accent-red">
-            <h3>Lo que NUNCA va en <code>spec.md</code></h3>
+            <h3>Prohibido en <code>spec.md</code></h3>
             <ul class="mt-sm">
-              <li>“Usar Redis con TTL de 600s” → eso es <strong>cómo</strong> (va en <code>plan.md</code>).</li>
-              <li>“Crear clase <code>CouponManagerService</code>” → detalle de código.</li>
-              <li>Adjetivos vagos: <em>“rápido”</em>, <em>“seguro”</em>, <em>“intuitivo”</em>, <em>“manejar errores adecuadamente”</em>.</li>
+              <li>Nombres de librerías (<code>argparse</code>, <code>Redis</code>, <code>SQLAlchemy</code>).</li>
+              <li>Nombres de archivos, esquemas JSON/SQL o firmas de funciones (eso va en <code>plan.md</code>).</li>
+              <li>Adjetivos no medibles: <em>“rápido”</em>, <em>“intuitivo”</em>, <em>“robusto”</em>. Pon el umbral o no lo pongas.</li>
+              <li>Unir dos comportamientos con <em>“y”</em> en un mismo <code>RF</code> → divídelos en dos <code>RF</code>.</li>
             </ul>
-            <div class="callout callout-green mt-md">
-              <strong>Prueba ácida:</strong> Si cambias de PostgreSQL a SQLite o de React a Vue, tu <code>spec.md</code> debería seguir siendo 100% válido.
+            <div class="callout callout-green mt-sm">
+              <strong>La sección más infravalorada:</strong> <em>“Fuera de alcance”</em> frena al agente cuando intenta ser demasiado creativo.
             </div>
           </div>
         </div>
         <aside class="notes">
-          [01:46 - 01:51] Separar QUÉ (spec) de CÓMO (plan) evita atar los requisitos de negocio a decisiones de infraestructura prematuras.
+          [01:42 - 01:46] Subraya las tres reglas de oro sacadas de `spec-generator/SKILL.md`: 1) Un requisito = una frase; 2) Sección "Fuera de alcance" siempre; 3) Prohibido adjetivos no medibles.
         </aside>
       </section>
 
-      <!-- Slide 26: La Fase Clave — /clarify -->
-      <section data-module="Bloque 4 · /clarify" data-time="01:51 – 01:56">
+      <!-- Slide 28: Notación EARS -->
+      <section data-module="Bloque 4 · Notación EARS" data-time="01:46 – 01:51">
         <div class="slide-header">
-          <h2>La Fase Secreta que Más Dinero Ahorra: <code>/clarify</code></h2>
-          <span class="meta-tag badge-amber">Matar la Ambigüedad</span>
+          <h2>Notación EARS: 5 Patrones para Matar la Ambigüedad</h2>
+          <span class="meta-tag">Easy Approach to Requirements Syntax</span>
+        </div>
+        <p class="slide-subtitle">Creada por Alistair Mavin (Rolls-Royce): frases cortas, estructuradas y 100% testables tanto por humanos como por LLMs.</p>
+        <table class="comparison-table table-compact">
+          <thead>
+            <tr>
+              <th>Patrón</th>
+              <th>Plantilla EARS</th>
+              <th>Cuándo usarlo</th>
+              <th>Ejemplo concreto</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1. Ubicuo</td>
+              <td><code>EL SISTEMA &lt;hará&gt;</code></td>
+              <td>Siempre cierto, sin condición</td>
+              <td><code>EL SISTEMA almacenará los datos en un único archivo JSON local legible.</code></td>
+            </tr>
+            <tr>
+              <td>2. Evento</td>
+              <td><code>CUANDO &lt;disparador&gt;, EL SISTEMA &lt;hará&gt;</code></td>
+              <td>Responde a una acción o entrada</td>
+              <td><code>CUANDO el usuario ejecute `habits done`, EL SISTEMA registrará la fecha de hoy.</code></td>
+            </tr>
+            <tr>
+              <td>3. Estado</td>
+              <td><code>MIENTRAS &lt;estado&gt;, EL SISTEMA &lt;hará&gt;</code></td>
+              <td>Vigente mientras dura una condición</td>
+              <td><code>MIENTRAS no exista ningún hábito, EL SISTEMA invitará a crear el primero.</code></td>
+            </tr>
+            <tr class="row-highlight">
+              <td>4. No deseado</td>
+              <td><code>SI &lt;condición&gt;, ENTONCES EL SISTEMA &lt;hará&gt;</code></td>
+              <td>Errores, fallos y casos límite</td>
+              <td><code>SI el archivo JSON está corrupto, ENTONCES EL SISTEMA abortará sin sobrescribirlo.</code></td>
+            </tr>
+            <tr>
+              <td>5. Opcional</td>
+              <td><code>DONDE &lt;opción activa&gt;, EL SISTEMA &lt;hará&gt;</code></td>
+              <td>Comportamiento bajo flag o modo</td>
+              <td><code>DONDE se pase `--verbose`, EL SISTEMA mostrará información de depuración.</code></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="callout mt-sm">
+          <strong>Regla práctica:</strong> Elige un patrón por requisito (no los mezcles sin criterio). Cada requisito escrito en EARS se traduce casi 1-a-1 a un caso de prueba.
+        </div>
+        <aside class="notes">
+          [01:46 - 01:51] Explica EARS con calma: es uno de los mayores saltos de calidad que aporta el curso de MoureDev. La fila 4 ("No deseado: SI... ENTONCES...") obliga a pensar explícitamente en los errores antes de codear.
+        </aside>
+      </section>
+
+      <!-- Slide 29: Clarificación en Modo QA -->
+      <section data-module="Bloque 4 · Clarificación QA" data-time="01:51 – 01:55">
+        <div class="slide-header">
+          <h2>Fase de Clarificación: El Agente como QA Profesional</h2>
+          <span class="meta-tag badge-amber">Detectar sin Asumir</span>
         </div>
         <div class="split-60-40">
           <div class="card card-accent-amber">
-            <h3>¿Por qué obligar al agente a preguntar antes de diseñar?</h3>
-            <p class="mt-sm">Por defecto, los modelos son complacientes: ante una duda, <strong>asumen y siguen escribiendo</strong>. En <code>/clarify</code> invertimos la regla: <em>prohibido asumir</em>.</p>
-            <div class="grid-2 mt-sm" style="gap: 10px;">
-              <div class="callout" style="margin-top: 0;">
-                <strong>Concurrencia:</strong> ¿Qué pasa si dos peticiones llegan en el mismo milisegundo?
-              </div>
-              <div class="callout" style="margin-top: 0;">
-                <strong>Idempotencia:</strong> ¿Qué ocurre si el cliente reintenta por red lenta?
-              </div>
-              <div class="callout" style="margin-top: 0;">
-                <strong>Permisos:</strong> ¿Quién puede cancelar o reembolsar y hasta cuándo?
-              </div>
-              <div class="callout" style="margin-top: 0;">
-                <strong>Límites:</strong> ¿Máximo por usuario? ¿Redondeo de decimales? ¿Zona horaria?
-              </div>
+            <h3>Dos momentos clave para preguntar</h3>
+            <ul class="mt-sm">
+              <li><strong>1. Entrevista inicial (de 1 en 1, máx. 6):</strong> el agente pregunta sobre bordes, errores y alcance antes de redactar <code>spec.md</code>.</li>
+              <li><strong>2. Auditoría QA de la spec:</strong> le pides al agente <em>“Revisa la spec como QA: busca ambigüedades, contradicciones, casos límite ausentes y choques con la constitución. <strong>Solo detecta, no resuelvas</strong>”</em>.</li>
+            </ul>
+            <div class="callout callout-amber mt-md">
+              <strong>Por qué “solo detecta, no resuelvas”:</strong> si dejas que la IA resuelva sus propias dudas, vuelve a inventar reglas de negocio por ti.
             </div>
           </div>
           <div class="card card-soft-amber card-accent-amber">
             <h3>Regla de Costo 1 → 10 → 100</h3>
             <ul class="mt-sm">
-              <li><strong>1x</strong> corregir una línea en <code>spec.md</code> durante <code>/clarify</code>.</li>
-              <li><strong>10x</strong> corregir esquema y endpoints cuando ya estás en <code>plan.md</code>.</li>
-              <li><strong>100x</strong> corregir código, migraciones y tests rotos en producción.</li>
+              <li><strong>1x</strong> corregir una frase en <code>spec.md</code> durante clarificación.</li>
+              <li><strong>10x</strong> rediseñar módulos y formato de datos en <code>plan.md</code>.</li>
+              <li><strong>100x</strong> corregir migraciones, bugs y regresiones en producción.</li>
             </ul>
-            <p class="mt-md text-xs">Cada respuesta de <code>/clarify</code> se registra en la sección <em>Clarifications</em> de <code>spec.md</code>.</p>
+            <p class="mt-md text-xs">Si durante la entrevista el usuario pregunta <em>“¿cómo lo harías?”</em>, el agente redirige al QUÉ.</p>
           </div>
         </div>
         <aside class="notes">
-          [01:51 - 01:56] Adoptar únicamente este hábito (pedirle a la IA 3-5 preguntas críticas antes de planificar) ya reduce drásticamente el retrabajo.
+          [01:51 - 01:55] Recalca el matiz brillante de `prompts.md`: "Solo detecta, no resuelvas". La decisión de producto siempre la cierra el humano; la IA actúa como lupa implacable de huecos.
         </aside>
       </section>
 
-      <!-- Slide 27: Artefacto 3 — plan.md -->
-      <section data-module="Bloque 4 · plan.md" data-time="01:56 – 02:00">
+      <!-- Slide 30: Artefactos 3 y 4 — plan.md y tasks.md -->
+      <section data-module="Bloque 4 · plan.md y tasks.md" data-time="01:55 – 02:00">
         <div class="slide-header">
-          <h2>Artefacto 3: <code>plan.md</code> (El Cómo Técnico)</h2>
-          <span class="meta-tag">Arquitectura + Contratos</span>
+          <h2>Artefactos 3 y 4: <code>plan.md</code> y <code>tasks.md</code></h2>
+          <span class="meta-tag">Diseño y Desglose</span>
         </div>
-        <div class="split-45-55">
+        <div class="grid-2">
           <div class="card card-accent-cyan">
-            <h3>Del Qué al Cómo</h3>
-            <p class="mt-sm">Toma <code>spec.md</code> ya clarificado y lo traduce a ingeniería respetando <code>constitution.md</code>.</p>
+            <h3><code>plan.md</code> — El CÓMO Técnico</h3>
             <ul class="mt-sm">
-              <li><strong>Modelo de datos:</strong> tablas, índices, restricciones únicas, estados.</li>
-              <li><strong>Contratos de interfaz:</strong> endpoints, payloads, códigos HTTP exactos.</li>
-              <li><strong>Flujo crítico:</strong> bloqueos, colas, transacciones, idempotencia.</li>
-              <li><strong>Trade-offs:</strong> qué alternativa descartamos y por qué.</li>
-              <li><strong>Mapa de archivos:</strong> qué se crea o modifica y cómo se prueba.</li>
+              <li><strong>Estructura de módulos:</strong> qué archivo hace qué y qué <code>RF</code> cubre cada uno.</li>
+              <li><strong>Modelo de datos y contratos:</strong> JSON/SQL, CLI, códigos de salida, APIs.</li>
+              <li><strong>Decisiones justificadas + alternativa descartada:</strong> evita que en sesiones futuras el agente reintroduzca lo que descartaste.</li>
+              <li><strong>Estrategia de tests:</strong> cómo se probarán el núcleo, la persistencia y los bordes.</li>
             </ul>
-          </div>
-          <div class="code-window">
-            <div class="code-window-header">
-              <span class="code-filename">specs/001-reservas/plan.md</span>
-              <span class="code-lang">Markdown</span>
-            </div>
-            <pre><code class="language-markdown"># Plan Técnico: Reservas Temporales
-## Decisión de Concurrencia
-- Opción elegida: Transacción SQL + `SELECT ... FOR UPDATE` en `events`.
-- Alternativa descartada: Lock distribuido en Redis (añade infra extra).
-
-## Contratos API
-- `POST /api/v1/reservations` (Header `Idempotency-Key` obligatorio)
-  - `201 Created` | `409 Conflict` (sin cupo) | `422` (cupón inválido)
-
-## Estrategia de Verificación
-- Unit: cálculo de descuento con piso $0 y expiración UTC.
-- Integración: `Promise.all` con 2 reservas simultáneas sobre 1 cupo.</code></pre>
-          </div>
-        </div>
-        <aside class="notes">
-          [01:56 - 02:00] `plan.md` te permite auditar decisiones de arquitectura en 30 segundos antes de que el agente escriba 15 archivos.
-        </aside>
-      </section>
-
-      <!-- Slide 28: Artefacto 4 — tasks.md -->
-      <section data-module="Bloque 4 · tasks.md" data-time="02:00 – 02:02">
-        <div class="slide-header">
-          <h2>Artefacto 4: <code>tasks.md</code> (Tareas Atómicas Verificables)</h2>
-          <span class="meta-tag">Descomposición Ejecutable</span>
-        </div>
-        <div class="split-60-40">
-          <div class="code-window">
-            <div class="code-window-header">
-              <span class="code-filename">specs/001-reservas/tasks.md</span>
-              <span class="code-lang">Markdown</span>
-            </div>
-            <pre><code class="language-markdown">## Fase 1: Datos y Contratos
-- [ ] T-01 [FR-01] Crear migración `reservations` e índice único de idempotencia
-      Archivos: `db/migrations/004_reservations.sql`
-      Verify: `npm run db:migrate &amp;&amp; npm run test:schema`
-
-## Fase 2: Lógica de Dominio (TDD estricto)
-- [ ] T-02 [P] [FR-02] Regla de cupones con tope mínimo $0 y uso único
-      Archivos: `src/domain/coupon.ts`, `tests/coupon.spec.ts`
-      Verify: `vitest run tests/coupon.spec.ts` (RED → GREEN)
-- [ ] T-03 [FR-01] Servicio transaccional de hold por 10 min UTC
-      Depende de: T-01, T-02</code></pre>
           </div>
           <div class="card card-accent-indigo">
-            <h3>Anatomía de una buena tarea</h3>
+            <h3><code>tasks.md</code> — Pasos Atómicos (&lt;30 min)</h3>
             <ul class="mt-sm">
-              <li><strong>ID único (<code>T-01</code>):</strong> permite referenciarla en commits y chats.</li>
-              <li><strong>Trazabilidad (<code>[FR-02]</code>):</strong> sabes por qué existe esa tarea.</li>
-              <li><strong>Paralelismo (<code>[P]</code>):</strong> marca qué tareas no comparten archivos y pueden correr en paralelo.</li>
-              <li><strong>Alcance acotado:</strong> máximo 1–3 archivos por tarea para no saturar contexto.</li>
-              <li><strong>Comando Verify:</strong> ningún <code>[x]</code> se marca sin ejecutar la verificación.</li>
+              <li><strong>Tamaño pequeño:</strong> tareas de menos de 30 minutos ordenadas por dependencia.</li>
+              <li><strong>Trazabilidad explícita:</strong> cada tarea cita sus requisitos (<code>RF-1, RF-2</code>).</li>
+              <li><strong>Criterio binario:</strong> línea <code>Hecho cuando:</code> verificable por test o comando.</li>
+              <li><strong>Regla de oro al ejecutar:</strong> <em>“Implementa SOLO Tn, tests primero, ejecuta suite y PÁRATE”</em>.</li>
             </ul>
           </div>
         </div>
+        <div class="callout mt-md">
+          <strong>Control total:</strong> Revisar un <code>plan.md</code> de 40 líneas y aprobar <code>tasks.md</code> te da 10x más control que intentar revisar 900 líneas de código generadas de golpe.
+        </div>
         <aside class="notes">
-          [02:00 - 02:02] `tasks.md` evita implementaciones monolíticas y mantiene cada paso dentro de la ventana óptima de atención del modelo.
+          [01:55 - 02:00] Destaca dos trucos clave: 1) incluir la "alternativa descartada" en `plan.md`; 2) terminar cada prompt de implementación con "Implementa SOLO Tn y PÁRATE".
         </aside>
       </section>
 
-      <!-- Slide 29: SDD + TDD: Mejores Amigos -->
-      <section data-module="Bloque 4 · SDD + TDD" data-time="02:02 – 02:05">
+      <!-- Slide 31: Los 8 Prompts Esenciales del Flujo SDD -->
+      <section data-module="Bloque 4 · Los 8 Prompts SDD" data-time="02:00 – 02:03">
         <div class="slide-header">
-          <h2>SDD + TDD: Por qué se potencian mutuamente</h2>
-          <span class="meta-tag badge-green">Doble Bucle</span>
+          <h2>Los 8 Prompts Esenciales del Flujo SDD</h2>
+          <span class="meta-tag">Chuleta Práctica · hello-sdd</span>
+        </div>
+        <table class="comparison-table table-compact">
+          <thead>
+            <tr>
+              <th>Fase</th>
+              <th>Prompt esencial</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1. Constitución</td>
+              <td>“Proponme la constitución: N principios cortos y verificables sobre stack, calidad, tests y límites. Máx. 15 líneas. Espera mi aprobación.”</td>
+            </tr>
+            <tr>
+              <td>2. Spec (entrevista)</td>
+              <td>“NO escribas código. Hazme preguntas de 1 en 1 (máx. 6) sobre bordes, errores y alcance; genera <code>spec.md</code> con RF en EARS y Fuera de alcance.”</td>
+            </tr>
+            <tr>
+              <td>3. Clarificación</td>
+              <td>“Revisa la spec como un QA profesional: ambigüedades, contradicciones, casos límite y conflictos con la constitución. <strong>Solo detecta, no resuelvas.</strong>”</td>
+            </tr>
+            <tr>
+              <td>4. Plan</td>
+              <td>“Lee constitución y spec. Sin código: genera <code>plan.md</code> con módulos, datos, decisiones (con alternativa descartada) y estrategia de tests.”</td>
+            </tr>
+            <tr>
+              <td>5. Tareas</td>
+              <td>“Divide el plan en tareas de &lt;30 min, ordenadas por dependencia, con sus RF, una línea <code>Hecho cuando:</code> verificable y checkboxes.”</td>
+            </tr>
+            <tr class="row-highlight">
+              <td>6. Implementación</td>
+              <td>“Implementa <strong>SOLO</strong> la tarea <code>Tn</code>. Tests primero. Ejecuta la suite y muéstrame el resultado. Marca <code>Tn</code> como hecha y <strong>PÁRATE</strong>.”</td>
+            </tr>
+            <tr>
+              <td>7. Validación</td>
+              <td>“Recorre la spec <strong>RF por RF</strong>: qué test cubre cada uno y su resultado. Veredicto final: ¿spec cumplida?”</td>
+            </tr>
+            <tr>
+              <td>8. Cambio</td>
+              <td>“Nuevo requisito: <code>&lt;X&gt;</code>. <strong>NO toques código:</strong> actualiza primero la spec y muéstrame el diff.”</td>
+            </tr>
+          </tbody>
+        </table>
+        <aside class="notes">
+          [02:00 - 02:03] Esta tabla suele ser la diapositiva a la que más fotos le hace el público. Recomiéndales guardarla del repo como plantilla viva.
+        </aside>
+      </section>
+
+      <!-- Slide 32: SDD + TDD: Mejores Amigos -->
+      <section data-module="Bloque 4 · SDD + TDD" data-time="02:03 – 02:05">
+        <div class="slide-header">
+          <h2>SDD + TDD: Doble Bucle de Dirección y Precisión</h2>
+          <span class="meta-tag badge-green">Integración</span>
         </div>
         <div class="grid-2">
           <div class="card card-accent-indigo">
             <h3>Bucle Externo: SDD (Dirección)</h3>
             <p class="mt-sm">Garantiza que construimos el <strong>sistema correcto</strong>:</p>
             <ul>
-              <li><code>constitution.md</code> impone límites arquitectónicos.</li>
-              <li><code>spec.md</code> + <code>/clarify</code> eliminan suposiciones.</li>
-              <li><code>plan.md</code> alinea datos, APIs y módulos.</li>
+              <li><code>constitution.md</code> + <code>AGENTS.md</code> imponen límites reales.</li>
+              <li><code>spec.md</code> (EARS) + Clarificación QA eliminan suposiciones.</li>
+              <li><code>plan.md</code> alinea módulos, datos y contratos.</li>
               <li><code>tasks.md</code> ordena el trabajo sin olvidar requisitos.</li>
             </ul>
           </div>
@@ -1177,323 +1358,392 @@ export function applyDiscount(price: number, off: number): number {
             <h3>Bucle Interno: TDD (Precisión)</h3>
             <p class="mt-sm">Garantiza que construimos el <strong>código correctamente</strong>:</p>
             <ul>
-              <li>Por cada tarea de <code>tasks.md</code>, el criterio de <code>spec.md</code> se traduce primero a un <strong>test RED</strong>.</li>
+              <li>Por cada tarea <code>Tn</code> de <code>tasks.md</code>, cada <code>RF</code> en EARS se traduce a un <strong>test RED</strong>.</li>
               <li>El agente implementa siguiendo <code>plan.md</code> hasta ver <strong>GREEN</strong>.</li>
-              <li>Refactoriza bajo las reglas de <code>constitution.md</code> manteniendo todo en verde.</li>
+              <li>Al cerrar la feature, la validación <strong>RF por RF</strong> certifica cobertura real.</li>
             </ul>
           </div>
         </div>
         <div class="callout callout-green mt-md">
-          <strong>Fórmula ganadora:</strong> <code>spec.md</code> le dice al test qué asertar; el test en <strong>RED</strong> impide que el agente haga trampa o invente comportamiento; <code>plan.md</code> guía la implementación limpia.
+          <strong>Fórmula ganadora:</strong> La notación EARS de <code>spec.md</code> le dicta al test qué asertar; el test en <strong>RED</strong> impide trampas; <code>plan.md</code> guía la implementación limpia.
         </div>
         <aside class="notes">
-          [02:02 - 02:05] SDD y TDD son dos engranajes concéntricos: SDD da la dirección de sistema, TDD da la precisión en cada línea.
+          [02:03 - 02:05] Cierra el Bloque 4 conectando EARS con TDD: cada requisito EARS es casi una función de test en pytest o Vitest.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 5: EJEMPLO COMPLETO END-TO-END: CONFPASS (30 min · Slides 30–37)
+           BLOQUE 5: PRÁCTICA REAL END-TO-END: HABITS-CLI (30 min · Slides 33–40)
            ================================================================= -->
 
-      <!-- Slide 30: Divisor Bloque 5 -->
-      <section data-module="Bloque 5 · Caso ConfPass" data-time="30 min">
+      <!-- Slide 33: Divisor Bloque 5 -->
+      <section data-module="Bloque 5 · Caso Práctico habits-cli" data-time="30 min">
         <div class="section-divider">
           <div class="section-number">05</div>
           <div class="section-rule"></div>
           <div class="section-kicker">Bloque 05 · 30 Minutos</div>
-          <h1>Ejemplo End-to-End: “ConfPass”</h1>
-          <p>De un prompt ambiguo de reservas de entradas a una implementación concurrente, verificada y preparada para cambios.</p>
+          <h1>Práctica Real End-to-End: <code>habits-cli</code></h1>
+          <p>El proyecto real de <code>mouredev/hello-sdd</code>: de una idea simple de terminal a un software limpio, probado en <code>pytest</code> y auditado RF por RF.</p>
         </div>
         <aside class="notes">
-          [02:05 - 02:06] Aterrizamos todo en un caso realista de reservas para conferencias: ConfPass.
+          [02:05 - 02:06] Usamos `habits-cli` (del repo `mouredev/hello-sdd`) porque no requiere Docker ni infraestructura pesada: todo el mundo entiende el dominio y puede probarlo en Python estándar + pytest.
         </aside>
       </section>
 
-      <!-- Slide 31: El Problema y Vibe vs SDD -->
-      <section data-module="Bloque 5 · El Caso ConfPass" data-time="02:06 – 02:10">
+      <!-- Slide 34: El Proyecto habits-cli y los 5 fallos sin Spec -->
+      <section data-module="Bloque 5 · El Caso habits-cli" data-time="02:06 – 02:09">
         <div class="slide-header">
-          <h2>El Caso ConfPass: El Prompt Inocente vs La Realidad</h2>
-          <span class="meta-tag badge-red">Riesgos Ocultos</span>
+          <h2><code>habits-cli</code>: El Prompt Inocente vs Los Fallos Ocultos</h2>
+          <span class="meta-tag badge-red">Sin Spec vs Con SDD</span>
         </div>
         <div class="split-45-55">
           <div class="card card-accent-amber">
             <h3>El Prompt de Vibe Coding</h3>
             <div class="callout callout-amber mt-sm" style="font-family: var(--font-mono); font-size: 0.78em;">
-              “Crea una API en TypeScript para reservar entradas de conferencias. Los usuarios tienen 10 minutos para pagar, pueden usar cupones de descuento y si se agotan pasan a lista de espera.”
+              “Crea una CLI en Python para registrar hábitos de estudio y ver la racha de días consecutivos con add, done y list.”
             </div>
-            <p class="mt-md text-sm">Suena claro para un humano optimista... pero tiene al menos <strong>5 bombas de relojería</strong> para producción.</p>
+            <p class="mt-md text-sm">Parece un ejercicio trivial... hasta que el modelo rellena los huecos por su cuenta y genera <strong>5 fallos silenciosos</strong>.</p>
           </div>
           <div class="card card-soft-red card-accent-red">
             <h3>5 Fallos Clásicos sin Spec</h3>
             <ul class="mt-sm">
-              <li><strong>1. Sobreventa (Race Condition):</strong> dos usuarios compran el último asiento a la vez y ambos reciben <code>201</code>.</li>
-              <li><strong>2. Cupón infinito:</strong> un cupón de 1 uso se aplica 5 veces en paralelo.</li>
-              <li><strong>3. Total negativo:</strong> entrada de $30 con cupón de $50 devuelve total <code>-$20</code>.</li>
-              <li><strong>4. Inventario zombi:</strong> las reservas impagas nunca liberan cupo tras 10 min.</li>
-              <li><strong>5. Reintentos duplicados:</strong> un doble clic o timeout cobra/reserva dos veces.</li>
+              <li><strong>1. Duplicados invisibles:</strong> permite <code>"Python"</code> y <code>" python "</code> como hábitos distintos.</li>
+              <li><strong>2. Doble marcado el mismo día:</strong> ejecutar <code>done</code> dos veces rompe la racha o duplica fechas.</li>
+              <li><strong>3. Lógica mezclada con <code>print()</code>:</strong> imposible testear el cálculo de racha sin capturar consola.</li>
+              <li><strong>4. Racha mal definida:</strong> si completaste ayer pero aún no hoy, ¿tu racha es 0 o sigue viva?</li>
+              <li><strong>5. Pérdida de datos:</strong> si el JSON se corrompe, lo sobrescribe vacío y borra meses de historial.</li>
             </ul>
           </div>
         </div>
         <aside class="notes">
-          [02:06 - 02:10] Pregunta quién ha visto alguno de estos 5 bugs en producción. Ahora resolvemos ConfPass paso a paso con SDD.
+          [02:06 - 02:09] Repasa los 5 problemas reales. Todos se resuelven antes de escribir la primera línea gracias a constitución, spec EARS y clarificación QA.
         </aside>
       </section>
 
-      <!-- Slide 32: Paso 1 — constitution.md de ConfPass -->
-      <section data-module="Bloque 5 · ConfPass Constitution" data-time="02:10 – 02:13">
+      <!-- Slide 35: Paso 1 — constitution.md y AGENTS.md de habits-cli -->
+      <section data-module="Bloque 5 · Constitución y AGENTS.md" data-time="02:09 – 02:13">
         <div class="slide-header">
-          <h2>Paso 1 — <code>constitution.md</code> de ConfPass</h2>
-          <span class="meta-tag">Reglas Inmutables</span>
+          <h2>Paso 1 — <code>docs/constitution.md</code> y <code>AGENTS.md</code></h2>
+          <span class="meta-tag">Reglas y Comandos</span>
         </div>
-        <div class="split-60-40">
+        <div class="grid-2">
           <div class="code-window">
             <div class="code-window-header">
-              <span class="code-filename">.specify/memory/constitution.md</span>
+              <span class="code-filename">habits-cli/docs/constitution.md</span>
               <span class="code-lang">Markdown</span>
             </div>
-            <pre><code class="language-markdown"># Constitución — ConfPass Backend
-## I. Integridad de Inventario
-- El inventario disponible NUNCA puede ser negativo.
-- Reservas y redención de cupones deben ejecutarse en transacción SQL ACID.
-
-## II. Contratos e Idempotencia
-- Toda operación POST mutadora exige `Idempotency-Key`.
-- Timestamps y expiraciones estrictamente en UTC ISO-8601.
-- Errores HTTP siguen RFC 7807 (`type`, `title`, `status`, `detail`).
-
-## III. Stack y Verificación
-- TypeScript `strict: true`, Node 22, PostgreSQL, Vitest.
-- Prohibido cerrar una tarea sin prueba RED→GREEN y test de concurrencia en rutas críticas.</code></pre>
+            <pre><code class="language-markdown">1. **Simplicidad primero**: Python 3.12+ y solo stdlib (dev: pytest).
+2. **La spec manda**: nada entra si no está en la spec activa.
+3. **Lógica separada de interfaz**: `core` no imprime ni lee consola.
+4. **Tests como puerta**: cada tarea termina con tests en verde.
+5. **Datos locales y transparentes**: único archivo JSON legible.
+6. **Idioma**: código en inglés; mensajes y docs en español.</code></pre>
           </div>
-          <div class="card card-accent-indigo">
-            <h3>Qué logramos en 14 líneas</h3>
-            <ul class="mt-sm">
-              <li>Eliminamos el debate de stack en cada prompt.</li>
-              <li>Hacemos imposible legalmente que el agente use un array en memoria o ignore transacciones.</li>
-              <li>Exigimos idempotencia y RFC 7807 como estándar transversal.</li>
-              <li>Fijamos pruebas de concurrencia como criterio obligatorio.</li>
-            </ul>
+          <div class="code-window">
+            <div class="code-window-header">
+              <span class="code-filename">habits-cli/AGENTS.md</span>
+              <span class="code-lang">Markdown</span>
+            </div>
+            <pre><code class="language-markdown">## Comandos
+- Ejecutar: `python -m habits &lt;comando&gt;`
+- Tests: `pytest -q`
+
+## Reglas
+- Lee `docs/constitution.md` y la spec activa en `specs/`.
+- No añadas dependencias ni cambies el JSON sin actualizar spec.
+- No modifiques `specs/` salvo petición explícita.
+
+## Al terminar cualquier tarea
+- Ejecuta `pytest -q` y confirma que todo pasa.</code></pre>
           </div>
+        </div>
+        <div class="callout mt-md">
+          <strong>Resultado inmediato:</strong> Quedan bloqueados de raíz la instalación de librerías innecesarias (como Typer/Click), el acoplamiento del cálculo de rachas con <code>print()</code> y la edición silenciosa de contratos.
         </div>
         <aside class="notes">
-          [02:10 - 02:13] En menos de 15 líneas ya bloqueamos 3 de los 5 desastres típicos (race conditions sin transacción, falta de idempotencia y desorden de zonas horarias).
+          [02:09 - 02:13] Muestra cómo `constitution.md` y `AGENTS.md` trabajan juntos en el repo `habits-cli`.
         </aside>
       </section>
 
-      <!-- Slide 33: Paso 2 — spec.md de ConfPass -->
-      <section data-module="Bloque 5 · ConfPass Spec" data-time="02:13 – 02:17">
+      <!-- Slide 36: Paso 2 — spec.md en EARS de habits-cli -->
+      <section data-module="Bloque 5 · Spec en EARS" data-time="02:13 – 02:17">
         <div class="slide-header">
-          <h2>Paso 2 — <code>spec.md</code> de ConfPass</h2>
-          <span class="meta-tag">Requisitos Verificables</span>
+          <h2>Paso 2 — <code>specs/001-habits-mvp/spec.md</code> (EARS)</h2>
+          <span class="meta-tag">RF-1 a RF-11 + Fuera de Alcance</span>
         </div>
         <div class="split-60-40">
           <div class="code-window">
             <div class="code-window-header">
-              <span class="code-filename">specs/001-ticket-holds/spec.md</span>
+              <span class="code-filename">habits-cli/specs/001-habits-mvp/spec.md</span>
               <span class="code-lang">Markdown</span>
             </div>
-            <pre><code class="language-markdown"># Spec: Reserva Temporal, Cupones y Waitlist
-## Requisitos Funcionales
-- FR-01: Al crear una reserva, se bloquea 1 cupo en estado `HELD` por 10 min exactos (UTC).
-- FR-02: Un cupón válido descuenta monto fijo o %; el total final nunca será menor a 0.
-- FR-03: Si `available == 0`, la solicitud puede inscribirse en `WAITLIST` en orden FIFO.
+            <pre><code class="language-markdown">### Crear hábito (H1) &amp; Marcar hecho (H2)
+- RF-1: CUANDO el usuario ejecute `habits add &lt;nombre&gt;` válido y nuevo,
+  EL SISTEMA creará el hábito y lo confirmará (salida 0).
+- RF-2: SI el nombre ya existe (sin distinguir mayúsculas ni espacios),
+  ENTONCES EL SISTEMA no creará duplicado e informará conflicto (salida 1).
+- RF-5: SI el hábito ya está completado hoy, ENTONCES EL SISTEMA lo
+  comunicará sin duplicar registro (operación idempotente, salida 0).
 
-## Casos Borde y Criterios (Given/When/Then)
-- Edge-01: Dos usuarios solicitan el último cupo al mismo tiempo → 1 éxito, 1 rechazo por agotado.
-- Scenario: "Cupón excede el precio"
-  Given entrada de $30 y cupón de $50
-  When se crea la reserva
-  Then el total calculado es $0 y el cupón queda marcado `REDEEMED`.</code></pre>
+### Reglas transversales (Racha y Persistencia)
+- RF-10: EL SISTEMA calculará la racha como días consecutivos cuyo último
+  día sea hoy o ayer; si el último registro es anterior a ayer, es 0.
+- RF-11: SI el JSON existe pero es inválido, ENTONCES EL SISTEMA abortará
+  y NO sobrescribirá el archivo (salida 1).</code></pre>
           </div>
           <div class="card card-accent-cyan">
-            <h3>Fíjate en lo que NO dice</h3>
+            <h3>Lo que incluye la spec completa</h3>
             <ul class="mt-sm">
-              <li>No menciona tablas SQL ni nombres de columnas.</li>
-              <li>No menciona Express, Fastify ni Vitest.</li>
-              <li>Cada regla tiene un ID (<code>FR-01..03</code>, <code>Edge-01</code>).</li>
-              <li>Es comprensible por Producto, QA, Frontend y el agente IA.</li>
+              <li><strong>Historias H1–H3</strong> y <strong>11 requisitos (<code>RF-1..RF-11</code>)</strong> en EARS pura.</li>
+              <li><strong>Códigos de salida explícitos:</strong> <code>0</code> éxito, <code>1</code> error.</li>
+              <li><strong>Orden de <code>list</code> (<code>RF-7</code>):</strong> racha descendente y luego alfabético.</li>
+              <li><strong>Fuera de alcance:</strong> cuentas multiusuario, sincronización en la nube, editar/borrar hábitos o colores en consola.</li>
             </ul>
           </div>
         </div>
         <aside class="notes">
-          [02:13 - 02:17] `FR-02` y el escenario "$30 vs $50" eliminan el total negativo. Ahora toca cerrar las dudas restantes con `/clarify`.
+          [02:13 - 02:17] Señala cómo `RF-2`, `RF-5`, `RF-10` y `RF-11` cierran cuatro de los cinco bugs que vimos hace dos slides, sin mencionar ni una sola función Python todavía.
         </aside>
       </section>
 
-      <!-- Slide 34: Paso 3 — /clarify en ConfPass -->
-      <section data-module="Bloque 5 · ConfPass /clarify" data-time="02:17 – 02:21">
+      <!-- Slide 37: Paso 3 — Clarificación como QA en habits-cli -->
+      <section data-module="Bloque 5 · Clarificación QA" data-time="02:17 – 02:20">
         <div class="slide-header">
-          <h2>Paso 3 — Sesión de <code>/clarify</code> en ConfPass</h2>
-          <span class="meta-tag badge-amber">4 Preguntas Críticas</span>
+          <h2>Paso 3 — Revisión QA: Ambigüedades Detectadas Antes del Código</h2>
+          <span class="meta-tag badge-amber">Solo Detectar, Luego Decidir</span>
         </div>
         <div class="grid-2">
           <div class="card card-accent-amber">
-            <h3>Lo que el agente pregunta antes de planear</h3>
+            <h3>Preguntas que levanta el agente QA</h3>
             <ol class="mt-sm">
-              <li><strong>Q1:</strong> Si un usuario deja expirar su hold, ¿el cupón usado vuelve a estar disponible o se quema?</li>
-              <li><strong>Q2:</strong> ¿Un mismo usuario puede tener más de una reserva <code>HELD</code> activa en el mismo evento?</li>
-              <li><strong>Q3:</strong> Al liberarse un cupo, ¿la waitlist se promueve automático a <code>HELD</code> o solo notifica?</li>
-              <li><strong>Q4:</strong> ¿Un cupón agotado falla la reserva entera o la crea sin descuento?</li>
+              <li><strong>Q1:</strong> Si guardo <code>"Estudiar Python"</code> y luego consulto <code>habits done "estudiar python"</code>, ¿se respeta el nombre original al listar?</li>
+              <li><strong>Q2:</strong> En <code>habits list</code>, ¿si dos hábitos empatan en racha (ej. 3 días), en qué orden salen?</li>
+              <li><strong>Q3:</strong> Si el archivo <code>habits.json</code> aún no existe la primera vez, ¿es error o arranque limpio?</li>
+              <li><strong>Q4:</strong> ¿La racha cuenta solo si ya marqué hoy, o sigue viva si marqué ayer?</li>
             </ol>
           </div>
           <div class="card card-soft-green card-accent-green">
             <h3>Decisiones cerradas en <code>spec.md</code></h3>
             <ul class="mt-sm">
-              <li><strong>A1:</strong> Si la reserva expira (<code>EXPIRED</code>), el cupón <strong>se libera</strong> atómicamente.</li>
-              <li><strong>A2:</strong> Máximo <strong>1 hold activo por usuario y evento</strong> (devuelve existente o 409).</li>
-              <li><strong>A3:</strong> Promoción automática FIFO al siguiente en waitlist con nuevo hold de 10 min.</li>
-              <li><strong>A4:</strong> Cupón inválido/agotado <strong>rechaza</strong> con <code>422</code>; nunca cobra precio completo en silencio.</li>
+              <li><strong>A1:</strong> Comparación insensible a mayúsculas/espacios (<code>strip + casefold</code>), conservando el nombre original al mostrar.</li>
+              <li><strong>A2:</strong> Desempate alfabético ascendente (<code>RF-7</code>).</li>
+              <li><strong>A3:</strong> Si no existe el archivo → estado vacío sin error; si existe y está corrupto → abortar sin tocarlo (<code>RF-11</code>).</li>
+              <li><strong>A4:</strong> Viva si el último día completado es <code>hoy</code> o <code>ayer</code> (<code>RF-10</code>).</li>
             </ul>
           </div>
         </div>
-        <div class="callout callout-amber mt-md">
-          <strong>Piensa en esto:</strong> Sin estas 4 respuestas, el agente habría lanzado una moneda al aire en las 4 reglas. 2 minutos de <code>/clarify</code> evitaron 4 bugs de negocio graves.
-        </div>
         <aside class="notes">
-          [02:17 - 02:21] Destaca Q4: cobrar precio completo cuando falla un cupón es uno de los peores bugs silenciosos en e-commerce.
+          [02:17 - 02:20] La pregunta A4 es clásica: si llevas 10 días estudiando y entras a las 8:00 AM antes de estudiar hoy, ¡ver racha 0 sería desmotivador! La clarificación lo dejó cristalino antes de programar.
         </aside>
       </section>
 
-      <!-- Slide 35: Paso 4 — plan.md de ConfPass -->
-      <section data-module="Bloque 5 · ConfPass Plan" data-time="02:21 – 02:25">
+      <!-- Slide 38: Paso 4 — plan.md de habits-cli -->
+      <section data-module="Bloque 5 · plan.md" data-time="02:20 – 02:24">
         <div class="slide-header">
-          <h2>Paso 4 — <code>plan.md</code> de ConfPass</h2>
-          <span class="meta-tag">Arquitectura + Datos</span>
+          <h2>Paso 4 — <code>plan.md</code>: Arquitectura, JSON y Decisión Clave</h2>
+          <span class="meta-tag">Diseño Técnico</span>
         </div>
         <div class="svg-box mb-sm">
-          <svg viewBox="0 0 980 155" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arquitectura de ConfPass">
+          <svg viewBox="0 0 980 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Arquitectura de habits-cli">
             <defs>
-              <marker id="arr-arch" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <marker id="arr-hab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
                 <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e3a8a"/>
               </marker>
             </defs>
-            <rect x="14" y="28" width="170" height="92" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="99" y="60" text-anchor="middle" fill="#111827" font-family="JetBrains Mono, monospace" font-size="12.5" font-weight="700">POST /reservations</text>
-            <text x="99" y="84" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Valida esquema +</text>
-            <text x="99" y="100" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Idempotency-Key</text>
+            <rect x="20" y="24" width="215" height="88" rx="6" fill="#eff6ff" stroke="#1e3a8a" stroke-width="1.8"/>
+            <text x="127" y="54" text-anchor="middle" fill="#1e3a8a" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">habits/cli.py</text>
+            <text x="127" y="76" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">argparse (stdlib) · español</text>
+            <text x="127" y="94" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">stdout / stderr · exit 0 / 1</text>
 
-            <line x1="184" y1="74" x2="218" y2="74" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-arch)"/>
+            <line x1="235" y1="68" x2="295" y2="68" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-hab)"/>
 
-            <rect x="224" y="28" width="175" height="92" rx="6" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.8"/>
-            <text x="311" y="60" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">Idempotency Guard</text>
-            <text x="311" y="84" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">¿Clave ya vista?</text>
-            <text x="311" y="100" text-anchor="middle" fill="#1e3a8a" font-family="Inter, sans-serif" font-size="11">Devuelve respuesta previa</text>
+            <rect x="302" y="24" width="290" height="88" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+            <text x="447" y="54" text-anchor="middle" fill="#047857" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">habits/core.py (Puro)</text>
+            <text x="447" y="76" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="11.5">add_habit · mark_done · streak · list_habits</text>
+            <text x="447" y="94" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">Cero print() · Inyecta today: date (RF-1..8, 10)</text>
 
-            <line x1="399" y1="74" x2="433" y2="74" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-arch)"/>
+            <line x1="592" y1="68" x2="652" y2="68" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-hab)"/>
 
-            <rect x="439" y="28" width="235" height="92" rx="6" fill="#ecfdf5" stroke="#047857" stroke-width="1.8"/>
-            <text x="556" y="58" text-anchor="middle" fill="#047857" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">TX ACID: Lock &amp; Hold</text>
-            <text x="556" y="80" text-anchor="middle" fill="#111827" font-family="JetBrains Mono, monospace" font-size="11">SELECT ... FOR UPDATE</text>
-            <text x="556" y="100" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Descuenta cupo + cupón atómico</text>
-
-            <line x1="674" y1="74" x2="708" y2="74" stroke="#1e3a8a" stroke-width="1.8" marker-end="url(#arr-arch)"/>
-
-            <rect x="714" y="28" width="250" height="92" rx="6" fill="#fffbeb" stroke="#b45309" stroke-width="1.8"/>
-            <text x="839" y="58" text-anchor="middle" fill="#b45309" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">Expiry Worker (UTC)</text>
-            <text x="839" y="80" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Libera expirados + cupón</text>
-            <text x="839" y="100" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11">Promueve 1º en Waitlist (FIFO)</text>
+            <rect x="659" y="24" width="300" height="88" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+            <text x="809" y="54" text-anchor="middle" fill="#111827" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700">habits/storage.py → habits.json</text>
+            <text x="809" y="76" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="11.5">load / save JSON (version: 1, fechas ISO)</text>
+            <text x="809" y="94" text-anchor="middle" fill="#b91c1c" font-family="Inter, sans-serif" font-size="11.5">Nunca escribe si load falló (RF-9, RF-11)</text>
           </svg>
         </div>
         <div class="grid-3 mt-sm">
-          <div class="card card-accent-cyan" style="padding: 12px 14px;">
-            <h4>Tablas Clave</h4>
-            <p class="text-xs"><code>events</code>, <code>reservations</code> (<code>CHECK available &gt;= 0</code>), <code>coupons</code>, <code>waitlist_entries</code>, <code>idempotency_keys</code>.</p>
-          </div>
           <div class="card card-accent-indigo" style="padding: 12px 14px;">
-            <h4>Invariante en BD</h4>
-            <p class="text-xs">Restricción única parcial en reservas <code>HELD</code> por <code>(event_id, user_id)</code> garantiza regla A2 incluso ante bugs.</p>
+            <h4>Alternativa Descartada</h4>
+            <p class="text-xs">Descartamos <code>typer</code>/<code>click</code> y SQLite para cumplir el Principio 1 de <code>constitution.md</code> (solo stdlib + JSON).</p>
           </div>
           <div class="card card-accent-green" style="padding: 12px 14px;">
-            <h4>Plan de Pruebas</h4>
-            <p class="text-xs">Dominio puro (Vitest) + integración real contra PostgreSQL con <code>Promise.all</code> para carrera.</p>
+            <h4>Testabilidad Sin Mocks</h4>
+            <p class="text-xs">La fecha <code>today: date</code> se <strong>inyecta</strong> en <code>core.py</code>; los tests prueban rachas deterministas sin mockear el reloj del sistema.</p>
+          </div>
+          <div class="card card-accent-cyan" style="padding: 12px 14px;">
+            <h4>Algoritmo de Racha (RF-10)</h4>
+            <p class="text-xs">1) Sin fechas → 0. 2) Si <code>last &lt; ayer</code> → 0. 3) Contar hacia atrás días consecutivos desde <code>last</code>.</p>
           </div>
         </div>
         <aside class="notes">
-          [02:21 - 02:25] Aquí sí entran PostgreSQL, `SELECT FOR UPDATE` e índices únicos parciales porque estamos en `plan.md`.
+          [02:20 - 02:24] Destaca la inyección de `today: date` en `core.py`: es una decisión de diseño sencilla en `plan.md` que hace los tests unitarios de `streak` facilísimos y libres de mocks frágiles.
         </aside>
       </section>
 
-      <!-- Slide 36: Paso 5 — tasks.md de ConfPass -->
-      <section data-module="Bloque 5 · ConfPass Tasks" data-time="02:25 – 02:29">
+      <!-- Slide 39: Paso 5 — tasks.md y TDD en pytest -->
+      <section data-module="Bloque 5 · tasks.md y TDD" data-time="02:24 – 02:29">
         <div class="slide-header">
-          <h2>Paso 5 — <code>tasks.md</code> de ConfPass</h2>
-          <span class="meta-tag">6 Tareas Atómicas</span>
-        </div>
-        <div class="code-window">
-          <div class="code-window-header">
-            <span class="code-filename">specs/001-ticket-holds/tasks.md</span>
-            <span class="code-lang">Markdown</span>
-          </div>
-          <pre><code class="language-markdown"># Tareas de Implementación — ConfPass
-- [ ] T-01 [FR-01, A2] Migración SQL: tablas + CHECK (available &gt;= 0) + unique hold por usuario
-      Verify: `npm run db:migrate &amp;&amp; npm run test:migrations`
-- [ ] T-02 [P] [FR-02] Función pura de cálculo de cupón con piso $0 + validaciones
-      Verify: `npx vitest run tests/domain/pricing.spec.ts` (RED → GREEN)
-- [ ] T-03 [P] [Art.II] Middleware de `Idempotency-Key` y respuestas RFC 7807
-      Verify: `npx vitest run tests/http/idempotency.spec.ts`
-- [ ] T-04 [FR-01, Edge-01, A4] Caso de uso transaccional `createHold` con `FOR UPDATE`
-      Depende de: T-01, T-02 | Verify: `npx vitest run tests/integration/hold-concurrency.spec.ts`
-- [ ] T-05 [FR-03, A1, A3] Job de expiración UTC + liberación de cupón + promoción FIFO de waitlist
-      Depende de: T-01, T-04 | Verify: `npx vitest run tests/integration/expiry-waitlist.spec.ts`
-- [ ] T-06 [All] Ruta `POST /api/v1/reservations` + suite completa + chequeo contra `constitution.md`
-      Verify: `npm test &amp;&amp; npm run typecheck`</code></pre>
-        </div>
-        <div class="callout mt-md">
-          <strong>Observa la disciplina:</strong> <code>T-02</code> y <code>T-03</code> llevan <code>[P]</code> (pueden hacerse en paralelo sin pisarse archivos), mientras que <code>T-04</code> espera sus cimientos.
-        </div>
-        <aside class="notes">
-          [02:25 - 02:29] Explica la ejecución tarea por tarea: leer requisitos, escribir RED, implementar GREEN, verificar comando y marcar `[x]`.
-        </aside>
-      </section>
-
-      <!-- Slide 37: Paso 6 — Ejecución TDD y Cambio de Requisito -->
-      <section data-module="Bloque 5 · Ejecución y Evolución" data-time="02:29 – 02:35">
-        <div class="slide-header">
-          <h2>Paso 6 — Verificación TDD y Evolución del Requisito</h2>
-          <span class="meta-tag badge-green">Cero Spec Drift</span>
+          <h2>Paso 5 — <code>tasks.md</code> (<code>T1..T8</code>) y Ejecución TDD</h2>
+          <span class="meta-tag badge-green">Implementar SOLO Tn y Parar</span>
         </div>
         <div class="split-60-40">
           <div class="code-window">
             <div class="code-window-header">
-              <span class="code-filename">tests/integration/hold-concurrency.spec.ts</span>
-              <span class="code-lang">TypeScript</span>
+              <span class="code-filename">specs/001-habits-mvp/tasks.md</span>
+              <span class="code-lang">Markdown</span>
             </div>
-            <pre><code class="language-typescript">it('permite 1 reserva y rechaza la segunda sobre el último cupo [Edge-01]', async () =&gt; {
-  await seedEvent({ id: 'conf-1', available: 1, price: 30 });
-
-  const [resA, resB] = await Promise.all([
-    createHold({ eventId: 'conf-1', userId: 'u1', key: 'k1' }),
-    createHold({ eventId: 'conf-1', userId: 'u2', key: 'k2' }),
-  ]);
-
-  const statuses = [resA.status, resB.status].sort();
-  expect(statuses).toEqual([201, 409]);
-  expect(await getAvailable('conf-1')).toBe(0);
-});</code></pre>
+            <pre><code class="language-markdown">- [x] T1. Esqueleto habits/, tests/, pytest. (RF: —)
+- [x] T2. storage.py: ausente/válido/corrupto. (RF-9, RF-11)
+- [x] T3. core.add_habit normalizado + duplicados. (RF-1..3)
+- [x] T4. core.mark_done idempotente con fecha inyectada. (RF-4..6)
+- [x] T5. core.streak con todos los casos límite. (RF-10)
+      Hecho cuando: tests racha 0, viva por ayer, rota y larga en verde.
+- [x] T6. core.list_habits ordenado + vacío. (RF-7, RF-8)
+- [x] T7. cli.py argparse + códigos 0/1 en español. (RF-1..8)
+- [x] T8. Validación final RF por RF + demo manual. (Todos)</code></pre>
           </div>
+          <div class="code-window">
+            <div class="code-window-header">
+              <span class="code-filename">tests/test_core.py (T5 · RF-10)</span>
+              <span class="code-lang">Python</span>
+            </div>
+            <pre><code class="language-python">def test_streak_alive_when_last_was_yesterday():
+    today = date(2026, 8, 27)
+    dates = ["2026-08-24", "2026-08-25", "2026-08-26"]
+    assert streak(dates, today=today) == 3
+
+def test_streak_breaks_if_older_than_yesterday():
+    today = date(2026, 8, 27)
+    assert streak(["2026-08-25"], today=today) == 0</code></pre>
+          </div>
+        </div>
+        <div class="callout callout-green mt-md">
+          <strong>Disciplina de ejecución:</strong> Cada tarea corre <strong>RED → GREEN → <code>pytest -q</code></strong>. El agente marca <code>[x]</code> solo tras observar el resultado y se detiene antes de pasar a la siguiente.
+        </div>
+        <aside class="notes">
+          [02:24 - 02:29] Muestra lo limpio que queda `test_core.py` gracias a inyectar `today=date(2026, 8, 27)`. Sin monkeypatching, sin sleeps, 100% determinista.
+        </aside>
+      </section>
+
+      <!-- Slide 40: Paso 6 — Validación RF por RF y Flujo de Cambio -->
+      <section data-module="Bloque 5 · Validación RF por RF y Cambio" data-time="02:29 – 02:35">
+        <div class="slide-header">
+          <h2>Paso 6 — Validación <code>RF por RF</code> y Cambio de Requisito</h2>
+          <span class="meta-tag badge-green">Cero Spec Drift</span>
+        </div>
+        <div class="grid-2">
           <div class="card card-accent-green">
+            <h3>Auditoría Final: Spec vs Tests</h3>
+            <table class="comparison-table table-compact mt-sm">
+              <thead>
+                <tr>
+                  <th>Req</th>
+                  <th>Test que lo cubre</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>RF-1..3</td>
+                  <td><code>test_core.py::test_add_*</code></td>
+                  <td style="color: var(--green); font-weight: 700;">PASS</td>
+                </tr>
+                <tr>
+                  <td>RF-4..6</td>
+                  <td><code>test_core.py::test_done_*</code></td>
+                  <td style="color: var(--green); font-weight: 700;">PASS</td>
+                </tr>
+                <tr>
+                  <td>RF-7..8</td>
+                  <td><code>test_core.py::test_list_*</code> + CLI</td>
+                  <td style="color: var(--green); font-weight: 700;">PASS</td>
+                </tr>
+                <tr>
+                  <td>RF-9, 11</td>
+                  <td><code>test_storage.py::test_corrupt_*</code></td>
+                  <td style="color: var(--green); font-weight: 700;">PASS</td>
+                </tr>
+                <tr>
+                  <td>RF-10</td>
+                  <td><code>test_core.py::test_streak_*</code></td>
+                  <td style="color: var(--green); font-weight: 700;">PASS</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="text-xs mt-sm" style="color: var(--green); font-weight: 600;">Veredicto: Spec 001 cumplida (11/11 RF verificados).</p>
+          </div>
+          <div class="card card-accent-indigo">
             <h3>Día 15: Llega un cambio real</h3>
-            <p class="text-sm mt-sm"><em>“Negocio pide que cupones VIP extiendan el hold a 20 minutos.”</em></p>
+            <p class="text-sm mt-sm"><em>“Queremos poder archivar o eliminar un hábito (<code>habits delete</code>) que estaba en Fuera de alcance.”</em></p>
             <ol class="mt-sm">
-              <li>Editar <code>FR-01</code> en <code>spec.md</code> (10m estándar, 20m VIP).</li>
-              <li>Actualizar cálculo de <code>expiresAt</code> en <code>plan.md</code>.</li>
-              <li>Añadir <code>T-07</code> en <code>tasks.md</code>.</li>
-              <li>Test <strong>RED</strong> nuevo → <strong>GREEN</strong> → suite completa verde.</li>
+              <li><strong>Prompt de Cambio:</strong> “NO toques código: actualiza primero la spec y muéstrame el diff.”</li>
+              <li>Sacar de <em>Fuera de alcance</em> y añadir <code>RF-12</code> en EARS.</li>
+              <li>Actualizar <code>plan.md</code> y añadir tarea <code>T9</code> en <code>tasks.md</code>.</li>
+              <li>Escribir test <strong>RED</strong> → implementar <strong>GREEN</strong> → validar <code>RF-12</code>.</li>
             </ol>
-            <p class="text-xs mt-sm" style="color: var(--green); font-weight: 600;">Nunca parcheamos solo el código dejando la spec mintiendo.</p>
+            <p class="text-xs mt-sm">Así mantenemos el modo <strong>Spec-Anchored</strong> sin deriva.</p>
           </div>
         </div>
         <aside class="notes">
-          [02:29 - 02:35] Muestra cómo el test de `Promise.all` atrapa fallos de concurrencia y cómo las specs evolucionan en el mismo PR cuando cambia negocio.
+          [02:29 - 02:35] La validación RF por RF al cerrar la feature impide que quede algún requisito olvidado. Y cuando llega un cambio nuevo, el ciclo vuelve siempre a la spec primero.
         </aside>
       </section>
 
       <!-- =================================================================
-           BLOQUE 6: ANTI-PATRONES, ADOPCIÓN, TALLER Y CIERRE (25 min · Slides 38–42)
+           BLOQUE 6: SIGUIENTE NIVEL, ANTI-PATRONES, TALLER Y CIERRE (25 min · Slides 41–46)
            ================================================================= -->
 
-      <!-- Slide 38: Anti-patrones de SDD -->
-      <section data-module="Bloque 6 · Anti-patrones" data-time="02:35 – 02:39">
+      <!-- Slide 41: El Siguiente Nivel — Bucle del Agente, Modo Plan y Skills -->
+      <section data-module="Bloque 6 · El Siguiente Nivel" data-time="02:35 – 02:39">
+        <div class="slide-header">
+          <h2>El Siguiente Nivel: Bucle del Agente, Modo Plan y Skills</h2>
+          <span class="meta-tag">Automatización Pro</span>
+        </div>
+        <div class="grid-3">
+          <div class="card card-accent-cyan">
+            <h3>1. Bucle Interno del Agente</h3>
+            <p class="text-sm mt-sm">Todo agente sólido repite 4 pasos:</p>
+            <ol class="mt-sm">
+              <li><strong>Explorar:</strong> leer repo, spec y contexto.</li>
+              <li><strong>Planificar:</strong> trazar estrategia antes de editar.</li>
+              <li><strong>Ejecutar:</strong> editar con herramientas.</li>
+              <li><strong>Verificar:</strong> correr tests y criterios.</li>
+            </ol>
+          </div>
+          <div class="card card-accent-indigo">
+            <h3>2. Modo Plan</h3>
+            <p class="text-sm mt-sm">Activa el modo solo-lectura / planificación del IDE o CLI antes de tocar archivos:</p>
+            <ul class="mt-sm">
+              <li>Obliga al modelo a investigar primero sin romper nada.</li>
+              <li>Te entrega el plan técnico revisable en segundos.</li>
+              <li>Alineado 100% con <code>plan.md</code> y <code>tasks.md</code>.</li>
+            </ul>
+          </div>
+          <div class="card card-accent-green">
+            <h3>3. Skills Reutilizables</h3>
+            <p class="text-sm mt-sm">Empaqueta tu proceso en el repo (ej. <code>.claude/skills/spec-generator/SKILL.md</code>):</p>
+            <ul class="mt-sm">
+              <li>Incluye la plantilla oficial y las reglas de notación EARS.</li>
+              <li>Cualquier miembro del equipo dispara el mismo estándar SDD.</li>
+            </ul>
+          </div>
+        </div>
+        <aside class="notes">
+          [02:35 - 02:39] Explica el Bloque 8 de hello-sdd: una vez dominas los archivos manuales, los automatizas mediante Modo Plan y Skills dentro del repositorio (`SKILL.md` + `spec-template.md`).
+        </aside>
+      </section>
+
+      <!-- Slide 42: Anti-patrones de SDD -->
+      <section data-module="Bloque 6 · Anti-patrones" data-time="02:39 – 02:42">
         <div class="slide-header">
           <h2>4 Anti-patrones de SDD (Trampas Comunes)</h2>
           <span class="meta-tag badge-red">Qué Evitar</span>
@@ -1501,15 +1751,15 @@ export function applyDiscount(price: number, off: number): number {
         <div class="grid-2">
           <div class="card card-soft-red card-accent-red">
             <h3>1. Waterfall Disfrazado</h3>
-            <p>Intentar especificar todo el producto de los próximos 6 meses antes de escribir una sola línea. Especifica por <strong>incrementos pequeños</strong> (1–3 días de trabajo).</p>
+            <p>Intentar especificar todo el producto de los próximos 6 meses antes de escribir una sola línea. Especifica por <strong>incrementos pequeños</strong> (1–3 días).</p>
           </div>
           <div class="card card-soft-red card-accent-red">
             <h3>2. Spec Drift (Deriva)</h3>
-            <p>Hacer un hotfix rápido en código sin actualizar <code>spec.md</code>. En 2 meses el agente lee una spec obsoleta y destruye tu hotfix.</p>
+            <p>Hacer un hotfix rápido en código sin actualizar <code>spec.md</code>. En 2 meses el agente lee una spec obsoleta y destruye tu arreglo.</p>
           </div>
           <div class="card card-soft-amber card-accent-amber">
             <h3>3. Specs Novela (40 páginas)</h3>
-            <p>Escribir documentos interminables que diluyen la atención del LLM y nadie lee en Code Review. Concisión quirúrgica &gt; volumen.</p>
+            <p>Escribir documentos interminables que diluyen la atención del LLM y nadie lee en Code Review. Concisión EARS &gt; volumen.</p>
           </div>
           <div class="card card-soft-amber card-accent-amber">
             <h3>4. Matar Moscas a Cañonazos</h3>
@@ -1517,12 +1767,12 @@ export function applyDiscount(price: number, off: number): number {
           </div>
         </div>
         <aside class="notes">
-          [02:35 - 02:39] SDD no es burocracia ciega: es ligero cuando la tarea es simple y estricto cuando el riesgo de negocio o concurrencia es alto.
+          [02:39 - 02:42] Evita el dogma: ajusta el nivel de SDD al riesgo real del cambio.
         </aside>
       </section>
 
-      <!-- Slide 39: Cuándo usar qué + Legacy -->
-      <section data-module="Bloque 6 · Adopción y Legacy" data-time="02:39 – 02:43">
+      <!-- Slide 43: Cuándo usar qué + Legacy -->
+      <section data-module="Bloque 6 · Adopción y Legacy" data-time="02:42 – 02:45">
         <div class="slide-header">
           <h2>Matriz de Decisión y Proyectos Legacy (Brownfield)</h2>
           <span class="meta-tag">Pragmatismo</span>
@@ -1532,44 +1782,44 @@ export function applyDiscount(price: number, off: number): number {
             <h3>¿Qué flujo uso hoy?</h3>
             <ul class="mt-sm">
               <li><strong>Vibe Coding:</strong> spikes, prototipos descartables, scripts de 1 uso.</li>
-              <li><strong>TDD directo:</strong> bugfix obvio o refactor interno acotado que ya entiendes en 1–2 archivos.</li>
-              <li><strong>SDD Ligero (Spec + Tasks):</strong> feature pequeña con 2–3 reglas claras.</li>
-              <li><strong>SDD Completo:</strong> dominio nuevo, pagos, permisos, concurrencia, integraciones críticas o trabajo multi-sesión.</li>
+              <li><strong>TDD directo:</strong> bugfix obvio o refactor interno acotado en 1–2 archivos.</li>
+              <li><strong>SDD Ligero (Spec + Tasks):</strong> feature pequeña con 2–4 requisitos EARS.</li>
+              <li><strong>SDD Completo:</strong> dominio nuevo, pagos, permisos, concurrencia o trabajo multi-sesión.</li>
             </ul>
           </div>
           <div class="card card-accent-indigo">
             <h3>¿Cómo meter SDD en un Legacy?</h3>
             <ol class="mt-sm">
               <li><strong>No reescribas todo:</strong> deja el legado en paz salvo lo que toques.</li>
-              <li><strong>Extrae la realidad:</strong> pide al agente leer el repo y redactar un <code>constitution.md</code> v1 (convenciones reales actuales).</li>
-              <li><strong>Aplica SDD en la frontera:</strong> cada <em>nueva</em> feature o refactor crítico estrena su carpeta <code>specs/</code>.</li>
-              <li><strong>Antes de tocar un módulo oscuro:</strong> genera un mini-spec del comportamiento actual + test de caracterización.</li>
+              <li><strong>Extrae la realidad:</strong> crea <code>AGENTS.md</code> y un <code>constitution.md</code> v1 reflejando las convenciones reales actuales.</li>
+              <li><strong>Aplica SDD en la frontera:</strong> cada <em>nueva</em> feature estrena su carpeta <code>specs/</code>.</li>
+              <li><strong>Antes de tocar un módulo oscuro:</strong> redacta mini-spec del comportamiento actual + tests de caracterización.</li>
             </ol>
           </div>
         </div>
         <aside class="notes">
-          [02:39 - 02:43] Destaca la estrategia para proyectos legacy (brownfield): no reescribir todo, documentar convenciones reales y usar tests de caracterización.
+          [02:42 - 02:45] Guía práctica para equipos que ya tienen proyectos en producción (brownfield).
         </aside>
       </section>
 
-      <!-- Slide 40: Taller Relámpago 15 min -->
+      <!-- Slide 44: Taller Relámpago 15 min -->
       <section data-module="Bloque 6 · Taller Práctico" data-time="15 min">
         <div class="slide-header">
           <h2>Taller Relámpago en Parejas (15 Minutos)</h2>
-          <span class="meta-tag badge-green">Manos a la Obra</span>
+          <span class="meta-tag badge-green">Práctica EARS + QA</span>
         </div>
         <div class="split-60-40">
           <div class="card card-accent-green">
             <h3>Tu Misión</h3>
-            <div class="callout mt-sm mb-sm" style="font-family: var(--font-mono); font-size: 0.78em;">
+            <div class="callout mt-sm mb-sm" style="font-family: var(--font-mono); font-size: 0.77em;">
               <strong>Prompt recibido del cliente:</strong><br />
               “Agrega notificaciones por correo cuando falle el cobro mensual de una suscripción.”
             </div>
-            <p class="text-sm">En parejas (papel, notas o editor), redacten en 15 minutos:</p>
+            <p class="text-sm">En parejas, redacten en 15 minutos:</p>
             <ol class="mt-sm">
-              <li><strong>2 reglas</strong> de <code>constitution.md</code> (ej. idempotencia, datos sensibles en logs).</li>
-              <li><strong>3 requisitos</strong> <code>FR-01..03</code> + <strong>2 casos borde</strong> en <code>spec.md</code>.</li>
-              <li><strong>3 preguntas</strong> de <code>/clarify</code> que frenarían al agente antes de codear.</li>
+              <li><strong>2 principios</strong> para <code>constitution.md</code> (ej. idempotencia, sin PII en logs).</li>
+              <li><strong>3 requisitos</strong> en <strong>notación EARS</strong> (<code>CUANDO...</code> / <code>SI... ENTONCES...</code>) + <strong>2 puntos Fuera de alcance</strong>.</li>
+              <li><strong>3 preguntas</strong> de Clarificación QA para detectar huecos antes del código.</li>
             </ol>
           </div>
           <div style="display: flex; flex-direction: column; justify-content: center; gap: 14px;">
@@ -1581,16 +1831,16 @@ export function applyDiscount(price: number, off: number): number {
               </div>
             </div>
             <div class="card" style="padding: 12px 14px;">
-              <p class="text-xs"><strong>Pista rápida:</strong> ¿Qué pasa si el proveedor de email cae? ¿Cuántos reintentos? ¿Incluye link de pago? ¿Se envía en cada reintento de Stripe?</p>
+              <p class="text-xs"><strong>Pista rápida:</strong> ¿Qué pasa si el proveedor de email cae? ¿Se envía en cada reintento de cobro? ¿Qué queda fuera (ej. SMS o push)?</p>
             </div>
           </div>
         </div>
         <aside class="notes">
-          [02:43 - 02:58] Pulsa "Iniciar" en el temporizador de 15 minutos. A los 12 minutos pide a 2 parejas compartir una pregunta de `/clarify`.
+          [02:45 - 03:00 -> Ajustar: 02:45 - 02:58 para dejar 2 min a slides 45-46] Pulsa Iniciar en el temporizador. Camina por la sala revisando que usen EARS y "Fuera de alcance".
         </aside>
       </section>
 
-      <!-- Slide 41: Checklist para el Lunes -->
+      <!-- Slide 45: Checklist para el Lunes -->
       <section data-module="Bloque 6 · Plan de Acción" data-time="02:58 – 02:59">
         <div class="slide-header">
           <h2>Checklist para el Lunes por la Mañana</h2>
@@ -1600,81 +1850,81 @@ export function applyDiscount(price: number, off: number): number {
           <div class="checklist-item">
             <div class="check-num">1</div>
             <div>
-              <h4>Crea tu <code>constitution.md</code> v1</h4>
-              <p class="text-xs">Solo 20 líneas con tus reglas reales de arquitectura, testing y errores.</p>
+              <h4>Crea <code>constitution.md</code> + <code>AGENTS.md</code></h4>
+              <p class="text-xs">Principios cortos (6–10 reglas) y comandos reales de verificación.</p>
             </div>
           </div>
           <div class="checklist-item">
             <div class="check-num">2</div>
             <div>
-              <h4>Prohíbete codear desde prompts vagos</h4>
-              <p class="text-xs">Si la feature dura más de 1 hora, escribe primero un <code>spec.md</code> corto.</p>
+              <h4>Redacta <code>spec.md</code> en EARS + Fuera de alcance</h4>
+              <p class="text-xs">Si la feature supera 1 hora, acuerda el QUÉ antes de generar código.</p>
             </div>
           </div>
           <div class="checklist-item">
             <div class="check-num">3</div>
             <div>
-              <h4>Institucionaliza <code>/clarify</code></h4>
-              <p class="text-xs">Pide al agente: “Hazme 5 preguntas críticas antes de proponer arquitectura”.</p>
+              <h4>Pasa la spec por Clarificación QA</h4>
+              <p class="text-xs">“Solo detecta ambigüedades y casos límite, no resuelvas.”</p>
             </div>
           </div>
           <div class="checklist-item">
             <div class="check-num">4</div>
             <div>
               <h4>Revisa <code>plan.md</code>, no 800 líneas de diff</h4>
-              <p class="text-xs">Corrige trade-offs y tablas cuando aún son 30 líneas de Markdown.</p>
+              <p class="text-xs">Valida módulos, datos y alternativas descartadas antes de implementar.</p>
             </div>
           </div>
           <div class="checklist-item">
             <div class="check-num">5</div>
             <div>
-              <h4>Exige evidencia TDD por tarea</h4>
-              <p class="text-xs">Test RED observado → implementación → GREEN real en terminal.</p>
+              <h4>Ejecuta <code>tasks.md</code> tarea a tarea con TDD</h4>
+              <p class="text-xs">Tests primero, comando de verificación en verde y <code>PÁRATE</code> al cerrar cada <code>Tn</code>.</p>
             </div>
           </div>
           <div class="checklist-item">
             <div class="check-num">6</div>
             <div>
-              <h4>Actualiza la spec en el mismo PR</h4>
-              <p class="text-xs">Si cambia el código, cambia la spec. Sin excepciones, sin Spec Drift.</p>
+              <h4>Valida <code>RF por RF</code> y evita el Spec Drift</h4>
+              <p class="text-xs">Todo cambio futuro entra por <code>spec.md</code> antes de tocar código.</p>
             </div>
           </div>
         </div>
         <aside class="notes">
-          [02:58 - 02:59] Resume de forma rápida las 6 acciones concretas para empezar el lunes.
+          [02:58 - 02:59] Resume las 6 acciones concretas para empezar el lunes sin fricción.
         </aside>
       </section>
 
-      <!-- Slide 42: Cierre, Recursos y Q&A -->
+      <!-- Slide 46: Cierre, Recursos y Q&A -->
       <section data-module="Cierre" data-hide-hud="true">
         <div class="closing-slide">
           <div>
             <div class="cover-kicker">Cierre · Preguntas y Respuestas</div>
-            <h1 style="font-size: 2.15em; max-width: 960px; margin-bottom: 18px;">
+            <h1 style="font-size: 2.1em; max-width: 980px; margin-bottom: 18px;">
               “Vibe Coding te da velocidad.<br />
               TDD te da confianza.<br />
               <span style="color: var(--accent);">SDD te da dirección a escala.</span>”
             </h1>
             <div class="grid-3 mt-md" style="max-width: 1080px;">
               <div class="card card-accent-cyan" style="padding: 14px 16px;">
-                <h4>Referencias Clave</h4>
+                <h4>Recursos SDD Prácticos</h4>
                 <ul class="text-xs mt-sm">
-                  <li><strong>GitHub Spec Kit</strong> (github.com/github/spec-kit)</li>
-                  <li><strong>Test-Driven Development</strong> — Kent Beck</li>
-                  <li><strong>Introducing BDD</strong> — Dan North</li>
+                  <li><strong>Hello SDD</strong> — github.com/mouredev/hello-sdd</li>
+                  <li><strong>Curso SDD (YouTube)</strong> — youtube.com/live/5HaOxAAA5qI</li>
+                  <li><strong>GitHub Spec Kit</strong> — github.com/github/spec-kit</li>
                 </ul>
               </div>
               <div class="card card-accent-indigo" style="padding: 14px 16px;">
-                <h4>Lecturas Recomendadas</h4>
+                <h4>Fundamentos Clásicos</h4>
                 <ul class="text-xs mt-sm">
-                  <li><strong>Domain-Driven Design</strong> — Eric Evans</li>
-                  <li><strong>Vibe Coding</strong> — Andrej Karpathy (2025)</li>
-                  <li><strong>RFC 7807</strong> — Problem Details for HTTP APIs</li>
+                  <li><strong>Notación EARS</strong> — Alistair Mavin</li>
+                  <li><strong>TDD by Example</strong> — Kent Beck</li>
+                  <li><strong>BDD</strong> (Dan North) &amp; <strong>DDD</strong> (Eric Evans)</li>
                 </ul>
               </div>
               <div class="card card-accent-green" style="padding: 14px 16px;">
                 <h4>Q&amp;A Abierto</h4>
-                <p class="text-xs mt-sm">¿Dudas sobre herramientas, integración con CI, equipos grandes o adopción en proyectos legacy?</p>
+                <p class="text-xs mt-sm">¿Dudas sobre EARS, <code>AGENTS.md</code>, Skills, integración con CI o cómo empezar en proyectos legacy?</p>
               </div>
             </div>
           </div>
@@ -1689,7 +1939,7 @@ export function applyDiscount(price: number, off: number): number {
           </div>
         </div>
         <aside class="notes">
-          [02:59 - 03:00] Cierre de la conferencia. Abre micrófonos para Preguntas y Respuestas finales.
+          [02:59 - 03:00] Agradece la asistencia, deja visibles los enlaces a hello-sdd y recursos, y abre turno de preguntas.
         </aside>
       </section>
 
