@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "slidev": {
+      "commit": "dd05e1d93e4fd1aa23ff68714f25886abac92be2",
+      "computedHash": "e16fe3f6e5c5d5ad1c156ca9250d89b455aed2663b9482e9dbdf59a4ea8c2364",
+      "skillPath": "skills/slidev/SKILL.md",
+      "source": "slidevjs/slidev",
+      "sourceType": "github"
+    },
+    "spec-driven-development": {
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "computedHash": "e560111a2823150a1be6d5a264cd3449dbdb9c67de011eea29204b4dee438e58",
+      "skillPath": "skills/spec-driven-development/SKILL.md",
+      "source": "addyosmani/agent-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
