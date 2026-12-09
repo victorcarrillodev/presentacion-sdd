@@ -9,13 +9,6 @@ aspectRatio: 16/9
 lineNumbers: true
 transition: slide-left
 mdc: true
----
-
-<!--
-Slidev entry point: importa cada módulo de pages/ en el orden definido en specs/001-presentacion-sdd-mvp/plan.md.
--->
-
----
 src: ./pages/00-apertura-perfil.md
 ---
 
